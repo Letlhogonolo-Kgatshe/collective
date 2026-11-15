@@ -1,0 +1,449 @@
+rules_version = '2';
+
+// Collective - Firestore security rules.
+//
+// The Android app reads and writes Firestore directly (there is no REST API
+// in between any more), so these rules are the only thing standing between
+// a signed-in phone and every other student's data. Each business rule the
+// old Express API enforced in code is enforced here instead.
+//
+// Anything that earns something - points, badges, a rating, a seat - has to
+// be backed by a document the rules can check, written in the same batch:
+//   * points/badges: one users/{uid}/awards/{action_sourceId} ledger entry per
+//     real service, ride or completed booking, so each can only pay out once;
+//   * ratings: one ratings/{bookingId} per completed booking, by its booker;
+//   * seats: accepting a ride booking takes a seat, cancelling it gives it back.
+//
+// Publish: Firebase Console -> Firestore Database -> Rules -> paste this
+// file -> Publish. Until it's published the project keeps its default
+// "deny everything" rules and the app cannot read a single document.
+//
+// Reference: https://firebase.google.com/docs/firestore/security/get-started
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isSelf(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    // Keep in sync with COLLECTIVE_ADMIN_EMAILS in android/gradle.properties.
+    function isAdmin() {
+      return signedIn() && request.auth.token.email in ['admin@collective.test'];
+    }
+
+    function changedKeys() {
+      return request.resource.data.diff(resource.data).affectedKeys();
+    }
+
+    function changedOnly(fields) {
+      return changedKeys().hasOnly(fields);
+    }
+
+    function userPath(uid) {
+      return /databases/$(database)/documents/users/$(uid);
+    }
+
+    function awardPath(uid, awardId) {
+      return /databases/$(database)/documents/users/$(uid)/awards/$(awardId);
+    }
+
+    function ratingPath(bookingId) {
+      return /databases/$(database)/documents/ratings/$(bookingId);
+    }
+
+    function bookingPath(bookingId) {
+      return /databases/$(database)/documents/bookings/$(bookingId);
+    }
+
+    function ridePath(rideId) {
+      return /databases/$(database)/documents/rides/$(rideId);
+    }
+
+    // South African cellphone numbers in E.164, by network prefix (Vodacom,
+    // MTN, Cell C, Telkom) - mirrors util/SaPhoneNumbers.kt. Empty = not given.
+    function validPhone(phone) {
+      return phone == ''
+        || (phone is string
+            && phone.matches('^[+]27(60|61|62|63|64|65|66|67|68|71|72|73|74|76|78|79|81|82|83|84)[0-9]{7}$'));
+    }
+
+    function blockedBy(ownerId, otherId) {
+      return exists(/databases/$(database)/documents/users/$(ownerId)/blocked/$(otherId));
+    }
+
+    // ---- Gamification ------------------------------------------------------
+    // Mirrors Constants.kt in the app.
+    function awardPoints(action) {
+      return action == 'SERVICE_CREATED' ? 15
+        : action == 'RIDE_OFFERED' ? 15
+        : action == 'BOOKING_COMPLETED' ? 10
+        : action == 'TRANSACTION_COMPLETED' ? 25
+        : -1;
+    }
+
+    // The thing being rewarded exists and really is this user's.
+    function earnedBy(uid, action, sourceId) {
+      return action == 'SERVICE_CREATED'
+          ? getAfter(/databases/$(database)/documents/services/$(sourceId)).data.userId == uid
+        : action == 'RIDE_OFFERED'
+          ? getAfter(ridePath(sourceId)).data.driverId == uid
+        : action == 'BOOKING_COMPLETED'
+          ? getAfter(bookingPath(sourceId)).data.userId == uid
+            && getAfter(bookingPath(sourceId)).data.status == 'Completed'
+        : action == 'TRANSACTION_COMPLETED'
+          ? getAfter(bookingPath(sourceId)).data.providerId == uid
+            && getAfter(bookingPath(sourceId)).data.status == 'Completed'
+        : false;
+    }
+
+    // Points, award counters and lastAwardId only move together with a new
+    // ledger entry, by exactly that entry's points and one count.
+    function awardApplied(uid, before, after) {
+      let awardId = after.lastAwardId;
+      let award = getAfter(awardPath(uid, awardId)).data;
+      let oldCounts = before.get('awardCounts', {});
+      let newCounts = after.get('awardCounts', {});
+      return !exists(awardPath(uid, awardId))
+        && after.get('points', 0) - before.get('points', 0) == award.points
+        && newCounts.diff(oldCounts).affectedKeys().hasOnly([award.action])
+        && newCounts.get(award.action, 0) == oldCounts.get(award.action, 0) + 1;
+    }
+
+    // Badges are never removed, and each new one needs the award counts that
+    // earn it (the same thresholds as GamificationEngine.kt).
+    function badgesValid(before, after) {
+      let oldBadges = before.get('badges', []);
+      let added = after.get('badges', []).toSet().difference(oldBadges.toSet());
+      let counts = after.get('awardCounts', {});
+      let trades = counts.get('BOOKING_COMPLETED', 0) + counts.get('TRANSACTION_COMPLETED', 0);
+      let ratingCount = after.get('ratingCount', 0);
+      return after.get('badges', []).toSet().hasAll(oldBadges)
+        && added.hasOnly(['first_trade', 'community_builder', 'road_warrior', 'five_star'])
+        && (!('first_trade' in added) || trades >= 1)
+        && (!('community_builder' in added) || trades >= 10)
+        && (!('road_warrior' in added) || counts.get('RIDE_OFFERED', 0) >= 5)
+        && (!('five_star' in added)
+            || (trades >= 5 && ratingCount > 0 && after.get('ratingSum', 0) >= 4.8 * ratingCount));
+    }
+
+    function gamificationValid(uid) {
+      let touched = changedKeys().hasAny(['points', 'awardCounts', 'lastAwardId']);
+      return (!touched || awardApplied(uid, resource.data, request.resource.data))
+        && badgesValid(resource.data, request.resource.data);
+    }
+
+    // A rating only lands on a profile alongside its ratings/{bookingId} doc.
+    function ratingApplied(uid) {
+      let ratingId = request.resource.data.lastRatingId;
+      let rating = getAfter(ratingPath(ratingId)).data;
+      return !exists(ratingPath(ratingId))
+        && rating.raterId == request.auth.uid
+        && rating.targetId == uid
+        && request.resource.data.ratingCount == resource.data.get('ratingCount', 0) + 1
+        && request.resource.data.ratingSum == resource.data.get('ratingSum', 0) + rating.stars;
+    }
+
+    // ---- Users -------------------------------------------------------------
+    match /users/{uid} {
+      // Any student can open one profile (provider names, ratings)...
+      allow get: if signedIn();
+      // ...but only an admin can pull the whole directory.
+      allow list: if isAdmin();
+
+      allow create: if isSelf(uid)
+        && request.resource.data.userId == uid
+        && request.resource.data.get('points', 0) == 0
+        && request.resource.data.get('ratingCount', 0) == 0
+        && request.resource.data.get('ratingSum', 0) == 0
+        && request.resource.data.get('badges', []).size() == 0
+        && request.resource.data.get('awardCounts', {}).size() == 0
+        && validPhone(request.resource.data.get('phoneNumber', ''));
+
+      // Your own profile. Rating fields are off limits (otherwise anyone could
+      // give themselves five stars) and gamification must be backed by awards.
+      allow update: if isSelf(uid)
+        && resource.data.get('deleted', false) != true
+        && changedOnly(['firstName', 'lastName', 'university', 'phoneNumber', 'skills',
+                        'transportRole', 'fcmTokens', 'points', 'badges', 'awardCounts',
+                        'lastAwardId', 'vehicle', 'licenceExpiry', 'driverStatus', 'updatedAt'])
+        // Drivers can ask to be verified (or withdraw), never verify themselves -
+        // and changing the car or licence date sends them back to "pending".
+        && (!changedKeys().hasAny(['vehicle', 'licenceExpiry', 'driverStatus'])
+            || request.resource.data.get('driverStatus', '') in ['pending', 'none'])
+        // Only checked when it changes, so an older stored number never blocks other updates.
+        && (!changedKeys().hasAny(['phoneNumber']) || validPhone(request.resource.data.phoneNumber))
+        && gamificationValid(uid);
+
+      // Deleting your account: personal details wiped, once and for good. The
+      // anonymous record stays so ratings and points can't be reset by
+      // deleting and re-registering, and nothing can edit it afterwards.
+      allow update: if isSelf(uid)
+        && resource.data.get('deleted', false) != true
+        && changedOnly(['firstName', 'lastName', 'university', 'phoneNumber', 'email',
+                        'skills', 'fcmTokens', 'deleted', 'updatedAt'])
+        && request.resource.data.deleted == true
+        && request.resource.data.get('firstName', '') == ''
+        && request.resource.data.get('lastName', '') == ''
+        && request.resource.data.get('university', '') == ''
+        && request.resource.data.get('phoneNumber', '') == ''
+        && request.resource.data.get('email', '') == ''
+        && request.resource.data.get('skills', []).size() == 0;
+
+      // The admin approves or rejects a pending driver after checking their
+      // licence and car registration in person - and can revoke a verified
+      // driver later (a complaint, a lapsed licence). A revoked driver can
+      // apply again, which puts them back to "pending".
+      allow update: if isAdmin()
+        && changedOnly(['driverStatus', 'driverRejectReason', 'driverReviewedAt', 'updatedAt'])
+        && ((resource.data.get('driverStatus', '') == 'pending'
+             && request.resource.data.driverStatus in ['verified', 'rejected'])
+            || (resource.data.get('driverStatus', '') == 'verified'
+             && request.resource.data.driverStatus == 'revoked'))
+        && request.resource.data.get('driverRejectReason', '').size() <= 200;
+
+      // Rating someone else: exactly one rating per completed booking.
+      allow update: if signedIn() && !isSelf(uid)
+        && changedOnly(['ratingSum', 'ratingCount', 'lastRatingId', 'updatedAt'])
+        && ratingApplied(uid);
+
+      allow delete: if false;
+
+      // Points ledger: one entry per action per source, never edited.
+      match /awards/{awardId} {
+        allow read: if isSelf(uid);
+        allow create: if isSelf(uid)
+          && request.resource.data.keys().hasOnly(['action', 'sourceId', 'points', 'createdAt'])
+          && awardId == request.resource.data.action + '_' + request.resource.data.sourceId
+          && request.resource.data.points == awardPoints(request.resource.data.action)
+          && earnedBy(uid, request.resource.data.action, request.resource.data.sourceId)
+          && getAfter(userPath(uid)).data.lastAwardId == awardId;
+        allow update, delete: if false;
+      }
+
+      // People this user has blocked. Only they can see or change the list.
+      match /blocked/{otherId} {
+        allow read, delete: if isSelf(uid);
+        allow create: if isSelf(uid)
+          && otherId != uid
+          && request.resource.data.keys().hasOnly(['blockedId', 'createdAt'])
+          && request.resource.data.blockedId == otherId;
+        allow update: if false;
+      }
+    }
+
+    // ---- Ratings -----------------------------------------------------------
+    // Id = the booking it rates, so a booking can only ever be rated once.
+    match /ratings/{bookingId} {
+      // Reviews are public to signed-in students - they're how people choose a provider or driver.
+      allow read: if signedIn();
+
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['bookingId', 'raterId', 'targetId', 'stars', 'comment', 'createdAt'])
+        && request.resource.data.get('comment', '') is string
+        && request.resource.data.get('comment', '').size() <= 300
+        && request.resource.data.bookingId == bookingId
+        && request.resource.data.raterId == request.auth.uid
+        && request.resource.data.stars is int
+        && request.resource.data.stars >= 1
+        && request.resource.data.stars <= 5
+        && get(bookingPath(bookingId)).data.userId == request.auth.uid
+        && get(bookingPath(bookingId)).data.status == 'Completed'
+        && request.resource.data.targetId == get(bookingPath(bookingId)).data.providerId
+        && getAfter(userPath(request.resource.data.targetId)).data.lastRatingId == bookingId;
+
+      allow update, delete: if false;
+    }
+
+    // ---- Services ----------------------------------------------------------
+    match /services/{serviceId} {
+      allow read: if signedIn();
+
+      allow create: if signedIn()
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.price is number
+        && request.resource.data.price >= 0
+        && request.resource.data.get('searchTokens', []).size() <= 2000;
+
+      // The owner edits their own listing; the price must stay a real amount.
+      allow update: if signedIn()
+        && resource.data.userId == request.auth.uid
+        && request.resource.data.userId == resource.data.userId
+        && request.resource.data.price is number
+        && request.resource.data.price >= 0
+        && request.resource.data.get('searchTokens', []).size() <= 2000;
+
+      allow delete: if signedIn() && resource.data.userId == request.auth.uid;
+    }
+
+    // ---- Rides -------------------------------------------------------------
+    match /rides/{rideId} {
+      allow read: if signedIn();
+
+      // Only drivers the admin has verified in person can offer rides.
+      allow create: if signedIn()
+        && request.resource.data.driverId == request.auth.uid
+        && get(userPath(request.auth.uid)).data.get('driverStatus', 'none') == 'verified'
+        && request.resource.data.availableSeats is int
+        && request.resource.data.availableSeats > 0;
+
+      // The driver: anything, but seats never go negative.
+      allow update: if signedIn()
+        && resource.data.driverId == request.auth.uid
+        && request.resource.data.driverId == resource.data.driverId
+        && request.resource.data.availableSeats is int
+        && request.resource.data.availableSeats >= 0;
+
+      // A passenger cancelling an accepted seat hands it back, in the same
+      // batch as deleting their booking.
+      allow update: if signedIn()
+        && resource.data.driverId != request.auth.uid
+        && changedOnly(['availableSeats', 'lastReleasedBookingId', 'updatedAt'])
+        && request.resource.data.availableSeats == resource.data.availableSeats + 1
+        && get(bookingPath(request.resource.data.lastReleasedBookingId)).data.userId == request.auth.uid
+        && get(bookingPath(request.resource.data.lastReleasedBookingId)).data.rideId == rideId
+        && get(bookingPath(request.resource.data.lastReleasedBookingId)).data.status == 'Accepted'
+        && !existsAfter(bookingPath(request.resource.data.lastReleasedBookingId));
+
+      allow delete: if signedIn() && resource.data.driverId == request.auth.uid;
+    }
+
+    // ---- Bookings ----------------------------------------------------------
+    // providerId (the listing's owner) is stored on each booking so that
+    // "requests for my listings" is a plain query both parties can prove they
+    // may run - the rules can't let a client scan everyone's bookings.
+    match /bookings/{bookingId} {
+      function listingOwner(data) {
+        return data.get('serviceId', null) != null
+          ? get(/databases/$(database)/documents/services/$(data.serviceId)).data.userId
+          : get(ridePath(data.rideId)).data.driverId;
+      }
+
+      function isRideBooking(data) {
+        return data.get('rideId', null) != null;
+      }
+
+      function isParty() {
+        return signedIn()
+          && (resource.data.userId == request.auth.uid
+              || resource.data.providerId == request.auth.uid);
+      }
+
+      // Pending -> Accepted/Declined, Accepted -> Completed. Nothing else.
+      function validTransition(from, to) {
+        return (from == 'Pending' && to in ['Accepted', 'Declined'])
+          || (from == 'Accepted' && to == 'Completed');
+      }
+
+      // Accepting a ride booking takes one seat, in the same transaction.
+      function seatTaken() {
+        return request.resource.data.status != 'Accepted'
+          || !isRideBooking(resource.data)
+          || getAfter(ridePath(resource.data.rideId)).data.availableSeats
+               == get(ridePath(resource.data.rideId)).data.availableSeats - 1;
+      }
+
+      // Deleting an accepted ride booking gives its seat back (unless the
+      // ride itself is already gone).
+      function seatReturned() {
+        return resource.data.status != 'Accepted'
+          || !isRideBooking(resource.data)
+          || !exists(ridePath(resource.data.rideId))
+          || getAfter(ridePath(resource.data.rideId)).data.availableSeats
+               == get(ridePath(resource.data.rideId)).data.availableSeats + 1;
+      }
+
+      allow read: if isParty();
+
+      // Booked as yourself, starting Pending, against the listing's real
+      // owner - never your own listing, and never a full ride.
+      allow create: if signedIn()
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.status == 'Pending'
+        && request.resource.data.providerId == listingOwner(request.resource.data)
+        && request.resource.data.providerId != request.auth.uid
+        && (!isRideBooking(request.resource.data)
+            || get(ridePath(request.resource.data.rideId)).data.availableSeats > 0)
+        // A service booking may ask for a time slot, with a short note.
+        && (request.resource.data.get('scheduledFor', null) == null || request.resource.data.scheduledFor is timestamp)
+        && (request.resource.data.get('note', null) == null
+            || (request.resource.data.note is string && request.resource.data.note.size() <= 300));
+
+      // Only the provider/driver moves a booking along - the booker can't
+      // accept or complete their own booking.
+      allow update: if signedIn()
+        && resource.data.providerId == request.auth.uid
+        && changedOnly(['status', 'updatedAt'])
+        && validTransition(resource.data.status, request.resource.data.status)
+        && seatTaken();
+
+      // Either party can delete a booking - the booker cancelling it, or the
+      // provider/driver clearing a declined/completed request off their list.
+      allow delete: if isParty() && seatReturned();
+    }
+
+    // ---- Messages ----------------------------------------------------------
+    match /messages/{messageId} {
+      function validText(text) {
+        return text is string && text.size() > 0 && text.size() <= 2000;
+      }
+
+      allow read: if signedIn()
+        && (resource.data.senderId == request.auth.uid
+            || resource.data.receiverId == request.auth.uid);
+
+      // Not to yourself, and not between people where either has blocked the other.
+      allow create: if signedIn()
+        && request.resource.data.senderId == request.auth.uid
+        && request.resource.data.receiverId != request.auth.uid
+        && validText(request.resource.data.message)
+        && !blockedBy(request.resource.data.receiverId, request.auth.uid)
+        && !blockedBy(request.auth.uid, request.resource.data.receiverId);
+
+      // The recipient can mark a message read.
+      allow update: if signedIn()
+        && resource.data.receiverId == request.auth.uid
+        && changedOnly(['read']);
+
+      // The sender can edit their own message's text - to something different
+      // (an unchanged "edit" must not mark the message as edited).
+      allow update: if signedIn()
+        && resource.data.senderId == request.auth.uid
+        && changedOnly(['message', 'edited', 'editedAt'])
+        && validText(request.resource.data.message)
+        && request.resource.data.message != resource.data.message
+        && request.resource.data.edited == true;
+
+      // "Delete for me": either person adds only themselves to hiddenFor.
+      allow update: if signedIn()
+        && (resource.data.senderId == request.auth.uid || resource.data.receiverId == request.auth.uid)
+        && changedOnly(['hiddenFor'])
+        && request.resource.data.hiddenFor.toSet().hasAll(resource.data.get('hiddenFor', []))
+        && request.resource.data.hiddenFor.toSet()
+             .difference(resource.data.get('hiddenFor', []).toSet()).hasOnly([request.auth.uid]);
+
+      // "Delete for everyone": the sender only.
+      allow delete: if signedIn() && resource.data.senderId == request.auth.uid;
+    }
+
+    // ---- Reports -----------------------------------------------------------
+    // Students report users (optionally a specific message); only an admin
+    // can read them or clear them once dealt with.
+    match /reports/{reportId} {
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['reporterId', 'reportedUserId', 'reason', 'details',
+                                                 'messageId', 'messageText', 'createdAt'])
+        && request.resource.data.reporterId == request.auth.uid
+        && request.resource.data.reportedUserId is string
+        && request.resource.data.reportedUserId != request.auth.uid
+        && request.resource.data.reason in ['spam', 'harassment', 'scam', 'inappropriate', 'other']
+        && request.resource.data.get('details', '').size() <= 500;
+
+      allow read, delete: if isAdmin();
+      allow update: if false;
+    }
+  }
+}

@@ -1,0 +1,604 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Setswana translations (POE multi-language requirement).
+  NOTE: These are AI-assisted translations produced during development and
+  have NOT been verified by a fluent Setswana speaker. Please review these
+  carefully (or ask a Setswana-speaking classmate/tutor) before your final
+  POE submission, and disclose the AI assistance in your AI Usage Write-up.
+-->
+<resources>
+    <string name="app_name">Collective</string>
+    <string name="notification_channel_id">collective_default_channel</string>
+    <string name="notification_channel_name">Dikitsiso tsa Collective</string>
+
+    <string name="action_continue">Tswelela</string>
+    <string name="action_cancel">Khansela</string>
+    <string name="action_ok">OK</string>
+    <string name="action_save">Boloka</string>
+    <string name="action_retry">Leka gape</string>
+    <string name="action_search">Batla</string>
+    <string name="action_send">Romela</string>
+    <string name="action_book_now">Beeletsa jaanong</string>
+    <string name="action_message">Molaetsa</string>
+    <string name="action_logout">Tswa</string>
+    <string name="action_edit">Fetola</string>
+    <string name="action_delete">Phimola</string>
+    <string name="action_offer_service">Ntsha tirelo</string>
+    <string name="action_offer_ride">Ntsha loeto</string>
+    <string name="action_join">Tsenela</string>
+    <string name="action_book">Beeletsa</string>
+    <string name="loading">E a laisa…</string>
+    <string name="error_generic">Go na le se se sa siamang. Tsweetswee leka gape.</string>
+    <string name="error_network">Ga go na khokelo ya inthanete. Go bontshiwa data e e bolokilweng.</string>
+    <string name="empty_state_generic">Ga go na sepe fano.</string>
+
+    <string name="login_title">O amogelesegile gape</string>
+    <string name="login_subtitle">Mmaraka wa mo kampaseng, o dirilwe ba baithuti</string>
+    <string name="login_email_label">Imeile ya moithuti / Leina la modirisi</string>
+    <string name="login_password_label">Password</string>
+    <string name="login_button">Tsena</string>
+    <string name="login_sso_google">Tswelela ka Google (SSO)</string>
+    <string name="login_no_account">Ga o na akhaonto?</string>
+    <string name="login_register_link">Ikwadise fano</string>
+    <string name="login_biometric_prompt_title">Bula Collective</string>
+    <string name="login_biometric_prompt_subtitle">Dirisa monwana wa gago kgotsa sefatlhego go tsena ka bonako</string>
+    <string name="login_use_biometric">Tsena ka biometrics</string>
+
+    <string name="register_title">Dira akhaonto ya gago</string>
+    <string name="register_first_name">Leina</string>
+    <string name="register_last_name">Sefane</string>
+    <string name="register_university">Yunibesithi</string>
+    <string name="register_email">Imeile ya moithuti</string>
+    <string name="register_phone">Nomoro ya mogala</string>
+    <string name="register_password">Password</string>
+    <string name="register_confirm_password">Tlhomamisa password</string>
+    <string name="register_password_hint">Bonnye ditlhaka di le 8, di na le maleta a magolo, a mannye, nomoro le letshwao</string>
+    <string name="register_button">Dira akhaonto</string>
+    <string name="register_have_account">A o setse o na le akhaonto?</string>
+    <string name="register_login_link">Tsena</string>
+
+    <string name="home_greeting">Dumela, %1$s</string>
+    <string name="home_search_placeholder">Batla ditirelo kgotsa batho</string>
+    <string name="home_nearby_services">Ditirelo tse di gaufi</string>
+    <string name="home_see_all">Bona tsotlhe</string>
+    <string name="home_need_transport">A o tlhoka dipalangwa?</string>
+    <string name="home_find_ride">Batla loeto</string>
+    <string name="home_recommended">Di gopolwa go wena</string>
+    <string name="home_quick_actions">Ditiro tse di bonako</string>
+    <string name="home_action_offer_service">Ntsha tirelo</string>
+    <string name="home_action_find_ride">Batla loeto</string>
+
+    <string name="nav_home">Legae</string>
+    <string name="nav_services">Ditirelo</string>
+    <string name="nav_transport">Dipalangwa</string>
+    <string name="nav_messages">Melaetsa</string>
+    <string name="nav_profile">Porofaele</string>
+
+    <string name="services_title">Ditirelo</string>
+    <string name="services_search_placeholder">Batla ditirelo, baithuti…</string>
+    <string name="services_category_all">Tsotlhe</string>
+    <string name="services_category_academic">Thuto</string>
+    <string name="services_category_tech">Thekenoloji</string>
+    <string name="services_category_creative">Botswerere</string>
+    <string name="services_category_errands">Ditiro tse dinnye</string>
+    <string name="services_category_other">Tse dingwe</string>
+    <string name="services_available">E teng jaanong</string>
+    <string name="services_busy">O tshwaregile</string>
+    <string name="services_create_title">Ntsha tirelo e ntšha</string>
+    <string name="services_field_title">Leina la tirelo</string>
+    <string name="services_field_description">Tlhaloso</string>
+    <string name="services_field_category">Setlhopha</string>
+    <string name="services_field_price">Tlhwatlhwa (R)</string>
+    <string name="services_field_availability">Nako e e teng</string>
+    <string name="services_detail_skills">Bokgoni</string>
+    <string name="services_detail_reviews">Maikutlo</string>
+
+    <string name="transport_title">Dipalangwa</string>
+    <string name="transport_tab_route">Tsela</string>
+    <string name="transport_tab_carpool">Go palangana</string>
+    <string name="transport_from">Go tswa</string>
+    <string name="transport_to">Go ya</string>
+    <string name="transport_students_driving_today">Baithuti ba le %1$d ba kgweetsa gompieno</string>
+    <string name="transport_seats_left">Ditulo tse di setseng: %1$d</string>
+    <string name="transport_offer_ride_title">Ntsha loeto</string>
+    <string name="transport_field_pickup">Lefelo la go tsaya</string>
+    <string name="transport_field_destination">Lefelo le o yang teng</string>
+    <string name="transport_field_date">Letlha</string>
+    <string name="transport_field_time">Nako</string>
+    <string name="transport_field_seats">Ditulo tse di teng</string>
+    <string name="transport_field_price">Tlhwatlhwa ya setulo (R)</string>
+    <string name="transport_offline_banner">Ga o a golagana. Go bontshiwa maeto a gago a bofelo a a bolokilweng — a tla baakanngwa fa o boa go golagana.</string>
+    <string name="transport_booking_confirmed">Setulo se kopilwe - go letelwa tumelo ya mokgweetsi</string>
+    <string name="transport_booking_failed">Go paletse go beeletsa loeto: %1$s</string>
+    <string name="transport_delete_confirm_title">Phimola tshupo eno ya loeto?</string>
+    <string name="transport_delete_confirm_message">Se tla tlosa yona mo go botlhe, go akaretsa le ba ba setseng ba beeleditse setulo. Ga se kgone go boelwa morago.</string>
+
+    <string name="messages_title">Melaetsa</string>
+    <string name="messages_search_placeholder">Batla melaetsa…</string>
+    <string name="messages_empty">Ga go na dipuisano tse di leng teng. Beeletsa tirelo kgotsa loeto go simolola go bua.</string>
+    <string name="messages_input_placeholder">Kwala molaetsa</string>
+
+    <string name="profile_title">Porofaele</string>
+    <string name="profile_stat_services">Ditirelo</string>
+    <string name="profile_stat_rides">Maeto</string>
+    <string name="profile_stat_reviews">Maikutlo</string>
+    <string name="profile_skills">Bokgoni</string>
+    <string name="profile_transport_role">Seabe sa dipalangwa</string>
+    <string name="profile_role_driver">Mokgweetsi</string>
+    <string name="profile_role_passenger">Mopalami</string>
+    <string name="profile_role_both">Tsotlhe pedi</string>
+    <string name="profile_badges">Dipapadi</string>
+    <string name="profile_points">Dintlha tse %1$d</string>
+    <string name="profile_notification_settings">Dipeakanyo tsa dikitsiso</string>
+    <string name="profile_edit_title">Fetola porofaele</string>
+
+    <string name="settings_title">Dipeakanyo</string>
+    <string name="settings_language">Puo</string>
+    <string name="settings_language_english">Seesemane</string>
+    <string name="settings_language_setswana">Setswana</string>
+    <string name="settings_language_afrikaans">Afrikaans</string>
+    <string name="settings_notifications">Dikitsiso</string>
+    <string name="settings_biometrics">Tsena ka monwana kgotsa sefatlhego</string>
+    <string name="settings_offline_mode">Mokgwa wa go se golagane</string>
+    <string name="settings_theme">Ponalo</string>
+    <string name="settings_about">Ka ga Collective</string>
+
+    <string name="badge_unlocked_title">O bulotse sekgele!</string>
+    <string name="badge_first_trade">Thekiso ya Ntlha</string>
+    <string name="badge_community_builder">Motheledi wa Setshaba</string>
+    <string name="badge_road_warrior">Mmui wa Tsela</string>
+    <string name="badge_five_star">Dinaledi tse Tlhano</string>
+
+    <string name="history_title">Histori ya dithekiso</string>
+    <string name="history_total_saved">Palogotlhe e e bolokilweng: R%1$.2f</string>
+    <string name="history_empty">Ga go na dithekiso go fitlha jaanong.</string>
+    <string name="history_my_bookings">Dibeeletso tsa me</string>
+    <string name="history_requests">Dikopo tse di tlang go nna</string>
+    <string name="history_requests_empty">Ga go na ope yo o beeleditseng ditirelo kgotsa maeto a gago.</string>
+    <string name="booking_accept">Amogela</string>
+    <string name="booking_decline">Gana</string>
+    <string name="booking_mark_completed">Tshwaya e feditswe</string>
+    <string name="booking_delete_confirm_title">Phimola beeletso eno?</string>
+    <string name="booking_delete_confirm_message">Se tla tlosa yona mo histiring ya gago le ya motho yo mongwe. Ga se kgone go boelwa morago.</string>
+    <string name="admin_title">Badirisi botlhe</string>
+    <string name="admin_summary">Baithuti ba le %1$d · ditirelo tse %2$d · maeto a %3$d</string>
+    <string name="admin_search_placeholder">Batla leina, imeile kgotsa yunibesithi…</string>
+    <string name="admin_field_user_id">ID ya modirisi</string>
+    <string name="admin_field_points">Dintlha</string>
+    <string name="admin_field_listings">Dilo tse di ntshitsweng</string>
+    <string name="admin_field_devices">Didirisiwa tse di kwadisitsweng</string>
+    <string name="error_fill_all_fields">Tsweetswee tlatsa dikarolo tsotlhe</string>
+    <string name="error_enter_email_password">Tsenya imeile le password ya gago</string>
+    <string name="services_rate_provider">Tlhatlhoba motlamedi yo</string>
+    <string name="profile_skills_placeholder">Python, Go ruta, Thadiso ya ditshwantsho</string>
+    <string name="offline_showing_saved">Ga go kgonege go fitlhelela seva – go bontshiwa data e e bolokilweng</string>
+    <string name="action_back">Boela morago</string>
+    <string name="offline_global_banner">Ga o a golagana – go bontshiwa data e e bolokilweng. Diphetogo di tla romelwa fa o boa go golagana.</string>
+    <string name="messages_sending">E a romelwa…</string>
+    <string name="messages_start_conversation">Ga go na melaetsa – dumedisa!</string>
+    <string name="transport_no_matches">Ga go na maeto a a tsamaelanang le mafelo ao.</string>
+    <string name="transport_your_ride">Loeto la gago</string>
+    <string name="service_booking_confirmed">Kopo ya go beeletsa e rometswe – go letelwa tumelo ya motlamedi</string>
+    <string name="services_own_listing">Eno ke tirelo ya gago</string>
+    <string name="services_delete_confirm_title">Phimola tirelo eno?</string>
+    <string name="services_delete_confirm_message">Se tla tlosa lenaneo mo go botlhe. Ga se kgone go boelwa morago.</string>
+    <string name="services_rate_hint">O ka tlhatlhoba motlamedi yo fa a sena go wetsa peeletso ya gago – go tswa go Porofaele → Hisetori ya ditirisano.</string>
+
+    <string name="login_forgot_password">O lebetse lefoko la sephiri?</string>
+    <string name="login_or">kgotsa</string>
+    <string name="reset_title">Fetola lefoko la gago la sephiri</string>
+    <string name="reset_message">Tsenya imeile e o ikwadisitseng ka yone mme re tla go romelela kgokagano ya go tlhopha lefoko le lesha la sephiri.</string>
+    <string name="reset_send">Romela kgokagano</string>
+    <string name="reset_sent">Fa go na le akhaonto ya %1$s, kgokagano ya go fetola e mo tseleng. Leba mo lebokosong la gago (le mo go spam).</string>
+
+    <string name="settings_section_account">Akhaonto</string>
+    <string name="settings_edit_profile_hint">Leina, yunibesithi, founu le bokgoni</string>
+    <string name="settings_reset_password">Fetola lefoko la sephiri</string>
+    <string name="settings_reset_sent">Kgokagano ya go fetola e romeletswe kwa go %1$s</string>
+    <string name="settings_blocked_users">Batho ba o ba thibileng</string>
+    <string name="settings_blocked_users_hint">Batho ba ba sa kgoneng go go romelela melaetsa</string>
+    <string name="settings_sign_out_confirm">Tswa mo Collective?</string>
+    <string name="settings_section_appearance">Ponalo</string>
+    <string name="settings_theme_system">Sisteme</string>
+    <string name="settings_theme_light">Lesedi</string>
+    <string name="settings_theme_dark">Lefifi</string>
+    <string name="settings_section_transport">Dipalangwa</string>
+    <string name="settings_ride_radius">Bophara jwa go batla dipalangwa</string>
+    <string name="settings_ride_radius_hint">Gore lefelo la go tsaya kgotsa go fologa le tshwanetse go nna gaufi jang le lefelo le o le tlhophileng</string>
+    <string name="settings_km">%1$d km</string>
+    <string name="settings_version">Kgatiso</string>
+    <string name="blocked_empty">Ga o a thiba ope.</string>
+
+    <string name="messages_edited">E fetotswe</string>
+    <string name="messages_unknown_student">Moithuti wa Collective</string>
+    <string name="chat_more">Dikgetho tse dingwe</string>
+    <string name="chat_edit">Fetola</string>
+    <string name="chat_editing">O fetola molaetsa</string>
+    <string name="chat_delete_confirm_title">Phimola molaetsa o?</string>
+    <string name="chat_delete_confirm_message">O tla tlosiwa mo go lona lobedi.</string>
+    <string name="chat_deleted_notice">Molaetsa o phimotswe</string>
+    <string name="chat_block">Thiba</string>
+    <string name="chat_unblock">Bula</string>
+    <string name="chat_block_confirm_title">Thiba %1$s?</string>
+    <string name="chat_block_confirm_message">Ga go ope wa lona yo o tla kgonang go romelela yo mongwe molaetsa. O ka mmula nako nngwe le nngwe mo Dithulaganyo → Batho ba o ba thibileng.</string>
+    <string name="chat_blocked_banner">O thibile motho yo.</string>
+    <string name="chat_blocked_notice">O mo thibile. Ga o kitla o amogela melaetsa go tswa go ene.</string>
+    <string name="chat_unblocked_notice">O mmulile</string>
+    <string name="chat_report_user">Bega modirisi</string>
+    <string name="chat_report_message">Bega molaetsa</string>
+    <string name="report_title">Bega kwa Collective</string>
+    <string name="report_details_hint">Go na le sengwe se sengwe se re tshwanetseng go se itse? (ga se tlamelo)</string>
+    <string name="report_send">Romela pego</string>
+    <string name="report_sent">Pego e romeletswe. Re a leboga go thusa Collective go nna e e babalesegileng.</string>
+    <string name="report_reason_spam">Spam</string>
+    <string name="report_reason_harassment">Go tshwenya kgotsa go gataka</string>
+    <string name="report_reason_scam">Tsietso kgotsa boferefere</string>
+    <string name="report_reason_inappropriate">Diteng tse di sa siamang</string>
+    <string name="report_reason_other">Sengwe se sengwe</string>
+
+    <string name="transport_full">E tletse</string>
+    <string name="booking_status_pending">E emetse</string>
+    <string name="booking_status_accepted">E amogetswe</string>
+    <string name="booking_status_declined">E ganetswe</string>
+    <string name="booking_status_completed">E feditswe</string>
+    <string name="history_points_earned">+%1$d dintlha ka ntlha ya dipeeletso tse di feditsweng</string>
+    <string name="history_you_rated">O tlhatlhobile %1$d★</string>
+    <string name="history_waiting_for_provider">E emetse karabo ya motlamedi</string>
+    <string name="history_rate_stars">Naya dinaledi tse %1$d</string>
+    <string name="profile_level">Kgato %1$d</string>
+
+    <string name="phone_hint">Sellefounu ya Aforika Borwa, sk. 082 123 4567</string>
+    <string name="phone_network_detected">%1$s · nomoro ya %2$s</string>
+
+    <string name="chat_delete_choice_message">E phimole mo go botlhe mo puisanong eno, kgotsa mo ponong ya gago fela?</string>
+    <string name="chat_delete_for_me_message">E tla tlosiwa mo ponong ya gago fela. Motho yo mongwe o santse a e bona.</string>
+    <string name="chat_delete_for_everyone">Phimola mo go botlhe</string>
+    <string name="chat_delete_for_me">Phimola mo go nna</string>
+
+    <string name="transport_type_trip">Loeto lwa gangwe</string>
+    <string name="transport_type_carpool">Go palama mmogo ka metlha</string>
+    <string name="transport_route_hint">Maeto a gangwe ka letlha le le rileng – beeletsa setulo sa loeto loo.</string>
+    <string name="transport_carpool_hint">Maeto a a tlwaelegileng a a abelanwang ka malatsi a a rileng – tsenela go palama mmogo nako nngwe le nngwe.</string>
+    <string name="transport_days">E tsamaya ka</string>
+    <string name="transport_pick_days_error">Tlhopha bonnye letsatsi le le lengwe le go palama mmogo go tsamayang ka lone</string>
+    <string name="transport_every_weekday">Letsatsi lengwe le lengwe la tiro</string>
+    <string name="transport_every_day">Letsatsi lengwe le lengwe</string>
+    <string name="transport_every">Ka %1$s</string>
+    <string name="transport_departed">E tsamaile</string>
+    <string name="transport_my_location">Lefelo la me</string>
+    <string name="transport_trip_count">Maeto a le %1$d</string>
+    <string name="transport_carpool_count">Ditlhopha tsa go palama mmogo di le %1$d</string>
+    <string name="transport_within_km">mo teng ga %1$d km</string>
+    <string name="day_mon">Mosupologo</string>
+    <string name="day_tue">Labobedi</string>
+    <string name="day_wed">Laboraro</string>
+    <string name="day_thu">Labone</string>
+    <string name="day_fri">Labotlhano</string>
+    <string name="day_sat">Matlhatso</string>
+    <string name="day_sun">Tshipi</string>
+
+    <string name="settings_section_notifications">Dikitsiso</string>
+    <string name="settings_ride_full_alerts">Kitsiso fa loeto lo tletse</string>
+    <string name="settings_ride_full_alerts_hint">Ntsibise fa setulo sengwe le sengwe sa loeto lo ke lo abang se tserwe</string>
+    <string name="notif_ride_full_title">Loeto lwa gago lo tletse</string>
+    <string name="notif_ride_full_body">Setulo sengwe le sengwe mo go %1$s se tserwe.</string>
+
+    <string name="history_none_with_status">Ga go na dipeeletso tse di nang le maemo a.</string>
+    <string name="history_sort_newest">Tse dintšhwa</string>
+    <string name="history_sort_oldest">Tse dikgologolo</string>
+    <string name="history_booked_on">E beeleditswe %1$s</string>
+
+    <string name="messages_sent">E romeletswe</string>
+    <string name="messages_read">E badilwe</string>
+
+    <string name="trip_share">Abelana ka loeto</string>
+    <string name="trip_no_phone">ga go nomoro e e abilweng</string>
+    <string name="trip_share_passenger">Ke palama le %1$s mo Collective: %2$s, %3$s. Nomoro ya mokgweetsi: %4$s.</string>
+    <string name="trip_share_driver">Ke palamisa %1$s mo Collective: %2$s, %3$s. Nomoro ya mopalami: %4$s.</string>
+    <string name="trip_share_location">Lefelo la me: %1$s</string>
+    <string name="sos_button">SOS</string>
+    <string name="sos_title">Thuso ya tshoganyetso</string>
+    <string name="sos_subtitle">Ga go letsetswe kgotsa go romelwe sepe go fitlha o netefatsa mo app e e latelang.</string>
+    <string name="sos_call_112">Letsetsa 112</string>
+    <string name="sos_call_112_hint">Nomoro ya tshoganyetso - e dira mo neteweking nngwe le nngwe, le fa o se na airtime</string>
+    <string name="sos_call_saps">Letsetsa 10111</string>
+    <string name="sos_call_saps_hint">Mogala wa tshoganyetso wa mapodisi a SAPS</string>
+    <string name="sos_text_contact">Romelela %1$s molaetsa</string>
+    <string name="sos_text_contact_hint">E romelela motho wa gago wa tshoganyetso dintlha tsa loeto le lefelo la gago</string>
+    <string name="sos_no_contact">Tsenya motho wa tshoganyetso mo Dithulaganyo → Pabalesego go mo romelela molaetsa go tswa fa</string>
+    <string name="sos_sms_body">SOS - ke tlhoka thuso. Ke mo loetong lwa Collective: %1$s, %2$s, le %3$s (%4$s).</string>
+    <string name="settings_section_safety">Pabalesego</string>
+    <string name="settings_emergency_contact">Motho wa tshoganyetso</string>
+    <string name="settings_emergency_contact_hint">Yo konopo ya SOS e mo romelelang molaetsa ka nako ya loeto</string>
+    <string name="settings_emergency_contact_explain">E bolokilwe mo founung eno fela - ga e ise e romelwe kwa ntle. Konopo ya SOS e ka romelela motho yo dintlha tsa loeto le lefelo la gago.</string>
+    <string name="settings_emergency_contact_name">Leina</string>
+
+    <string name="lock_title">Collective e notletswe</string>
+    <string name="lock_message">Dirisa monwana kgotsa sefatlhego sa gago go tswelela.</string>
+    <string name="lock_unlock">Bula</string>
+    <string name="lock_use_password">Dirisa lefoko la sephiri go na le moo</string>
+    <string name="settings_biometrics_hint">E oketsa kgetho ya monwana mo sekerining sa go tsena</string>
+    <string name="settings_biometrics_unavailable">E tlhoka monwana (kgotsa go bula ka sefatlhego go go babalesegileng) mo dithulaganyong tsa founu</string>
+    <string name="settings_biometrics_confirm">Netefatsa gore ke wena go tshuba go tsena ka monwana</string>
+    <string name="settings_biometrics_password_explain">Tsenya lefoko la gago la sephiri gangwe. Le bolokwa mo founung eno, le kwadilwe ka sephiri ka senotlolo se monwana wa gago fela o ka se bulang.</string>
+    <string name="settings_reopen_lock">Notlela gape fa app e bulwa sešwa</string>
+    <string name="settings_reopen_lock_hint">Kopa monwana wa gago fa o boa morago ga motsotso</string>
+    <string name="login_fingerprint">Tsena ka monwana</string>
+    <string name="login_fingerprint_as">jaaka %1$s</string>
+
+    <string name="settings_delete_account">Phimola akhaonto</string>
+    <string name="settings_delete_account_hint">Tlosa akhaonto le data ya gago ka bosakhutleng</string>
+    <string name="delete_account_title">Se ga se kgone go boelwa morago</string>
+    <string name="delete_account_what_goes">Go phimola akhaonto ya gago go tlosa: go tsena ga gago, leina, imeile, nomoro ya founu, yunibesithi le bokgoni, tirelo nngwe le nngwe le loeto lo o di abileng, peeletso nngwe le nngwe e o leng karolo ya yone (ditulo tse di amogetsweng di a busediwa), melaetsa e o e rometseng, le lenaane la batho ba o ba thibileng.</string>
+    <string name="delete_account_what_stays">Rekoto e e sa supeng leina ya dintlha le ditlhatlhobo tsa gago e a bolokwa gore di se ka tsa simololwa sešwa ka go ikwadisa gape. Melaetsa e ba bangwe ba go e rometseng e sala mo dipuisanong tsa bone kwa ntle ga leina la gago. Dipego tse o di dirileng di sala le motsamaisi.</string>
+    <string name="delete_account_type_to_confirm">Kwala %1$s go netefatsa</string>
+    <string name="delete_account_button">Phimola akhaonto ya me</string>
+    <string name="delete_account_button_google">Netefatsa ka Google o bo o phimola</string>
+
+    <string name="intro_services_title">Bona ditirelo tsa baithuti</string>
+    <string name="intro_services_body">Go ruta, thuso ya thekenoloji, go thala le ditiro go tswa mo baithuting ba khampase ya gago - kgotsa abela bokgoni jwa gago.</string>
+    <string name="intro_rides_title">Abelana ka maeto ka pabalesego</string>
+    <string name="intro_rides_body">Maeto a gangwe le go palama mmogo ka metlha mo Cape Town, ka Abelana ka loeto le konopo ya SOS mo loetong longwe le longwe lo lo amogetsweng.</string>
+    <string name="intro_points_title">Bona dintlha le dibeche</string>
+    <string name="intro_points_body">Peeletso nngwe le nngwe e e weditsweng, tirelo le loeto di go fa dintlha. Tlhatlhoba batho ba o dirisanang le bone go boloka setšhaba se ikanyega.</string>
+    <string name="intro_skip">Tlola</string>
+    <string name="intro_next">E e latelang</string>
+    <string name="intro_get_started">Simolola</string>
+    <string name="settings_show_intro">Bontsha matseno gape</string>
+
+    <string name="reviews_title">Ditshekatsheko · %1$s</string>
+    <string name="reviews_none_yet">Ga go ise go nne le ditshekatsheko.</string>
+    <string name="reviews_count">Ditshekatsheko di le %1$d</string>
+    <string name="review_comment_hint">Bolela gore go ne go tsamaya jang (ga se tlamelo)</string>
+    <string name="review_submit">Romela tlhatlhobo</string>
+    <string name="profile_my_reviews">Ditshekatsheko tsa me</string>
+
+    <string name="booking_slot_title">Beeletsa %1$s</string>
+    <string name="booking_slot_availability">Gantsi o a bonala: %1$s</string>
+    <string name="booking_slot_note">Molaetsa go motlamedi (ga se tlamelo)</string>
+    <string name="booking_slot_past">Nako eo e setse e fetile.</string>
+    <string name="booking_slot_request">Kopa peeletso</string>
+    <string name="history_slot">Ka %1$s</string>
+
+    <string name="driver_verified_badge">Mokgweetsi yo o netefaditsweng</string>
+    <string name="driver_title">Mokgweetsi yo o netefaditsweng</string>
+    <string name="driver_settings_hint">Bona beche ya netefatso mo maetong a o a abang</string>
+    <string name="driver_submit">Romela go netefatswa</string>
+    <string name="driver_update">Fetola dintlha</string>
+    <string name="driver_car_heading">Koloi ya gago</string>
+    <string name="driver_make">Mofuta (sk. Volkswagen)</string>
+    <string name="driver_model">Motlolo (sk. Polo)</string>
+    <string name="driver_colour">Mmala</string>
+    <string name="driver_plate">Poleite ya kwadiso</string>
+    <string name="driver_licence_expiry">Letlha la go fela ga laesense ya go kgweetsa</string>
+    <string name="driver_privacy_note">Ga go sepe se se romelwang. Dikwalo tsa gago di lebelelwa fa o le teng fela, mme bapalami ba bona koloi ya gago le beche fela.</string>
+    <string name="driver_status_none">Ga o ise o netefatswe</string>
+    <string name="driver_status_none_body">Tsenya koloi ya gago fa tlase mme o e romele go netefatswa go bona beche mo maetong a gago.</string>
+    <string name="driver_status_pending">O emetse go tlhatlhobiwa o le teng</string>
+    <string name="driver_status_pending_body">Tlisa laesense ya gago ya go kgweetsa le disiki ya laesense ya koloi (kgotsa dipampiri tsa kwadiso) kwa ofising ya botsamaisi ya khampase. Fa ba sena go di tlhatlhoba, o tla bona beche.</string>
+    <string name="driver_status_verified">O mokgweetsi yo o netefaditsweng</string>
+    <string name="driver_status_verified_body">Bapalami ba bona beche le koloi ya gago mo loetong longwe le longwe lo o lo abang. Go fetola dintlha tsa koloi go go busetsa go tlhatlhobiwa gape.</string>
+    <string name="driver_status_expired">Letlha la laesense ya gago le fetile</string>
+    <string name="driver_status_expired_body">Fetola letlha la go fela go tswa mo laesenseng e ntšhwa mme o e tlise go tlhatlhobiwa gape.</string>
+    <string name="driver_status_rejected">Ga o a amogelwa</string>
+    <string name="driver_status_rejected_body">Baakanya dintlha fa tlase mme o di romele gape, morago o tlise dikwalo tsa gago.</string>
+    <string name="driver_reject_reason">Lebaka: %1$s</string>
+    <string name="driver_withdraw">Emisa go nna mokgweetsi yo o netefaditsweng</string>
+    <string name="trip_share_vehicle">Koloi: %1$s</string>
+    <string name="admin_tab_drivers">Bakgweetsi (%1$d)</string>
+    <string name="admin_drivers_empty">Ga go na bakgweetsi ba ba emetseng go tlhatlhobiwa.</string>
+    <string name="admin_driver_car">Koloi</string>
+    <string name="admin_driver_check">Tlhatlhoba laesense ya go kgweetsa (leina, setshwantsho, letlha la go fela) le disiki ya laesense ya koloi kgatlhanong le dintlha tse pele o amogela.</string>
+    <string name="admin_driver_approve">Amogela</string>
+    <string name="admin_driver_reject_title">O se ka wa amogela %1$s?</string>
+    <string name="admin_driver_reject_reason">Lebaka (le bontshiwa mokgweetsi)</string>
+
+    <string name="admin_tab_users">Badirisi</string>
+    <string name="admin_tab_reports">Dipego (%1$d)</string>
+    <string name="admin_reports_empty">Ga go na dipego tse di butsweng.</string>
+    <string name="admin_report_by">E begilwe ke</string>
+    <string name="admin_report_when">Leng</string>
+    <string name="admin_report_details">Dintlha</string>
+    <string name="admin_report_message">Molaetsa</string>
+    <string name="admin_report_dismiss">Tswala</string>
+
+    <!-- Setlhopha 4 + popego e ntšhwa: ditsela tsa go tsena -->
+    <string name="login_option_google">Google</string>
+    <string name="login_option_fingerprint">Monwana</string>
+
+    <!-- Gae -->
+    <string name="home_today">Gompieno, %1$s</string>
+    <string name="home_signed_up">O ikwadisitse</string>
+    <string name="home_nothing_booked">Ga go sepe se se bukilweng</string>
+    <string name="home_find_something">Batla tirelo kgotsa palamo go simolola</string>
+    <string name="home_your_plan">Leano la gago</string>
+    <string name="home_nothing_on">Ga go sepe se se bukilweng ka %1$s</string>
+    <string name="home_block_bookings">Dibuka</string>
+    <string name="home_requests_waiting">dikopo di go emetse</string>
+    <string name="home_my_pending">%1$d tsa gago di sa ntse di emetse</string>
+    <string name="home_block_transport">Dipalangwa</string>
+    <string name="home_rides_available">dipalamo di le %1$d di a neelwa</string>
+
+    <!-- Hisitori ya ditirisano -->
+    <string name="history_tab_active">Tse di tsweletseng (%1$d)</string>
+    <string name="history_tab_past">Tse di fetileng (%1$d)</string>
+    <string name="history_past_rides">Dipalamo tse di fetileng</string>
+    <string name="history_past_rides_empty">Ga go na dipalamo tse di weditsweng.</string>
+    <string name="history_past_services">Ditirelo tse di fetileng</string>
+    <string name="history_past_services_empty">Ga go na dibuka tsa ditirelo tse di weditsweng.</string>
+    <string name="history_with">le %1$s</string>
+    <string name="history_from">go tswa go %1$s</string>
+    <string name="history_just_now">Gone jaanong</string>
+
+    <!-- Go buka tirelo -->
+    <string name="service_detail_title">Tirelo</string>
+    <string name="service_view">Bona tirelo</string>
+    <string name="service_stat_rating">Selekanyo</string>
+    <string name="service_stat_reviews">Ditshekatsheko</string>
+    <string name="service_stat_availability">E a bonala</string>
+    <string name="service_about">Ka ga yona</string>
+    <string name="service_select_date">Tlhopha letlha</string>
+    <string name="service_select_time">Tlhopha nako</string>
+    <string name="service_fee">Tlhwatlhwa</string>
+    <string name="service_pick_time">Tlhopha nako</string>
+    <string name="service_book">Buka</string>
+    <string name="service_review_title">Sekaseka buka</string>
+    <string name="service_review_subtitle">Tlhola dintlha pele o romela kopo.</string>
+    <string name="service_review_provider">Moabi</string>
+    <string name="service_review_details">Dintlha tsa buka</string>
+    <string name="service_review_payment">Kakaretso ya tuelo</string>
+    <string name="service_change">Fetola</string>
+    <string name="service_booking_fee">Tuelo ya go buka</string>
+    <string name="service_total">Palogotlhe</string>
+    <string name="service_pay_in_person">O duela moabi ka tlhamalalo fa lo kopana. Collective ga e ke e kopa dintlha tsa karata.</string>
+    <string name="service_confirm_booking">Netefatsa buka</string>
+    <string name="service_done_title">Buka e kopilwe!</string>
+    <string name="service_done_body">Kopo ya gago e kwa go %1$s. O tla amogela kitsiso fa ba e amogela.</string>
+    <string name="service_booking_ref">Buka #%1$s</string>
+    <string name="service_view_bookings">Bona dibuka tsa me</string>
+    <string name="service_go_home">Ya kwa Gae</string>
+    <string name="services_edit_title">Fetola tirelo</string>
+
+    <!-- Go phimola akhaonto -->
+    <string name="delete_account_heading">Phimola akhaonto ya gago</string>
+    <string name="delete_account_intro">Go phimola akhaonto ya gago ke ga ruri - ga o kitla o bona data ya gago gape.</string>
+    <string name="delete_account_you_have">O na le dintlha di le %1$d, dibeche di le %2$d le ditshekatsheko di le %3$d. Fa o phimola akhaonto ya gago, di tla latlhega ka bosakhutleng. A o tlhomamisegile?</string>
+    <string name="delete_account_go_back">Nnyaa, boela morago</string>
+    <string name="delete_account_continue">Ee, tswelela</string>
+
+    <!-- Netefatso ya mokgweetsi: go gogela morago -->
+    <string name="driver_status_revoked">Netefatso e gogetswe morago</string>
+    <string name="driver_status_revoked_body">Motsamaisi o go tseetse beche ya netefatso, ka jalo ga o kgone go neela dipalamo ga jaana. Tlhola dintlha tsa gago fa tlase o di romele gape go tlhatlhobiwa.</string>
+    <string name="admin_driver_revoke">Gogela morago</string>
+    <string name="admin_driver_revoke_title">Gogela morago netefatso ya ga %1$s?</string>
+    <string name="admin_drivers_waiting">Ba emetse tlhatlhobo</string>
+    <string name="admin_drivers_verified">Bakgweetsi ba ba netefaditsweng (%1$d)</string>
+    <string name="admin_drivers_verified_empty">Ga go na bakgweetsi ba ba netefaditsweng.</string>
+    <string name="offer_ride_not_verified_title">Bakgweetsi ba ba netefaditsweng fela</string>
+    <string name="offer_ride_not_verified_body">Go babalela bapalami, ke bakgweetsi fela ba laesense le koloi ya bona di tlhatlhobilweng ke motsamaisi ba ba ka neelang dipalamo.</string>
+    <string name="offer_ride_get_verified">Netefadiwa</string>
+
+    <!-- Tsela ya palangwa -->
+    <string name="transport_route_estimate">(fopholetso)</string>
+
+    <!-- Dikitsiso -->
+    <string name="channel_bookings">Dikopo tsa dibuka le dikarabo</string>
+    <string name="channel_messages">Melaetsa</string>
+    <string name="channel_reviews">Ditshekatsheko</string>
+    <string name="channel_reminders">Dikgopotso tsa go tsamaya</string>
+    <string name="notif_request_title">Kopo e ntšhwa ya buka</string>
+    <string name="notif_request_body">%1$s o batla go buka %2$s</string>
+    <string name="notif_request_body_slot">%1$s o batla go buka %2$s ka %3$s</string>
+    <string name="notif_accepted_title">Buka e amogetswe</string>
+    <string name="notif_accepted_body">%1$s o amogetse buka ya gago: %2$s</string>
+    <string name="notif_declined_title">Buka e ganetswe</string>
+    <string name="notif_declined_body">%1$s o ganne buka ya gago: %2$s</string>
+    <string name="notif_messages_title">%1$s (melaetsa e mešwa e le %2$d)</string>
+    <string name="notif_review_title">Tshekatsheko e ntšhwa</string>
+    <string name="notif_review_body">O bone %1$d★ - \"%2$s\"</string>
+    <string name="notif_review_body_stars">O bone %1$d★ ka ntlha ya buka e e weditsweng</string>
+    <string name="notif_a_service">tirelo</string>
+    <string name="notif_a_ride">palamo</string>
+    <string name="reminder_lead_30">mo metsotsong e le 30</string>
+    <string name="reminder_lead_60">mo oureng e le 1</string>
+    <string name="reminder_lead_120">mo diureng di le 2</string>
+    <string name="reminder_title_passenger">Palamo ya gago e tsamaya %1$s</string>
+    <string name="reminder_body_passenger">%1$s ka %2$s · %3$s</string>
+    <string name="reminder_title_driver">O a kgweetsa %1$s</string>
+    <string name="reminder_body_driver">%1$s ka %2$s · bapalami ba le %3$d</string>
+    <string name="reminder_title_service">Buka ya gago e simolola %1$s</string>
+    <string name="reminder_body_service">%1$s le %2$s ka %3$s</string>
+    <string name="reminder_title_provider">Buka e simolola %1$s</string>
+    <string name="reminder_body_provider">%1$s ya ga %2$s ka %3$s</string>
+    <string name="settings_notify_requests">Dikopo tsa dibuka</string>
+    <string name="settings_notify_requests_hint">Fa mongwe a buka nngwe ya ditirelo kgotsa dipalamo tsa gago</string>
+    <string name="settings_notify_updates">E amogetswe kgotsa e ganetswe</string>
+    <string name="settings_notify_updates_hint">Fa moabi kgotsa mokgweetsi a araba buka ya gago</string>
+    <string name="settings_notify_messages">Melaetsa</string>
+    <string name="settings_notify_messages_hint">Melaetsa e mešwa, kwa ntle ga mo puisanong e e buletsweng</string>
+    <string name="settings_notify_reviews">Ditshekatsheko</string>
+    <string name="settings_notify_reviews_hint">Fa mongwe a go lekanyetsa morago ga buka</string>
+    <string name="settings_reminders">Dikgopotso tsa go tsamaya</string>
+    <string name="settings_reminders_hint">Pele ga palamo e e amogetsweng kgotsa nako e e bukilweng - di tla le fa app e tswetswe</string>
+    <string name="settings_reminders_off">Tima</string>
+    <string name="settings_reminders_30">30 min</string>
+    <string name="settings_reminders_60">ura e le 1</string>
+    <string name="settings_reminders_120">diura di le 2</string>
+
+    <!-- Melaetsa -->
+    <string name="messages_filter_all">Tsotlhe</string>
+    <string name="messages_filter_unread">Tse di sa balwang</string>
+    <string name="messages_filter_unread_count">Tse di sa balwang (%1$d)</string>
+    <string name="messages_none_unread">O balile tsotlhe - ga go na dipuisano tse di sa balwang.</string>
+    <string name="messages_no_matches">Ga go na dipuisano tse di tsamaelanang le patlo ya gago.</string>
+    <string name="chat_today">Gompieno</string>
+    <string name="chat_yesterday">Maabane</string>
+
+    <!-- Tekolo ya popego: diphoso ka puo ya modirisi -->
+    <string name="error_not_signed_in">O tswile. Tsena gape go tswelela.</string>
+    <string name="error_price_negative">Tlhwatlhwa ga e kake ya nna kwa tlase ga R0.</string>
+    <string name="error_wrong_password">Lefoko leo la sephiri ga le a siama.</string>
+    <string name="error_wrong_credentials">Imeile kgotsa lefoko la sephiri le phoso. Di tlhole, kgotsa tobetsa O lebetse lefoko la sephiri.</string>
+    <string name="error_sign_in_failed">Ga re a kgona go go tsenya. Tlhola kgolagano ya gago o leke gape.</string>
+    <string name="error_email_in_use">Imeile eo e setse e kwadisitswe - tsena go na le moo.</string>
+    <string name="error_weak_password">Tlhopha lefoko la sephiri le le nonofileng.</string>
+    <string name="error_invalid_email">Tsenya aterese ya imeile e e siameng.</string>
+    <string name="error_registration_failed">Ga re a kgona go dira akhaonto ya gago. Tlhola dintlha tsa gago o leke gape.</string>
+    <string name="error_service_title">Naya tirelo setlhogo.</string>
+    <string name="error_delete_offline">O tshwanetse go bo o le mo inthaneteng go phimola akhaonto ya gago.</string>
+    <string name="error_report_self">Ga o kake wa ipega.</string>
+    <string name="error_rate_self">Ga o kake wa ilekanyetsa.</string>
+    <string name="error_message_self">Ga o kake wa iromelela molaetsa.</string>
+    <string name="error_message_blocked">Ga o kake wa romelela motho yo molaetsa - mongwe wa lona o thibetse yo mongwe.</string>
+    <string name="error_block_self">Ga o kake wa ithibela.</string>
+    <string name="error_message_empty">Kwala molaetsa pele.</string>
+    <string name="error_message_too_long">Molaetsa oo o leele thata - o kgaoganye go nna melaetsa e mekhutshwane.</string>
+    <string name="error_review_too_long">Tshekatsheko eo e leele thata - e nne kwa tlase ga ditlhaka di le 300.</string>
+    <string name="error_ride_full">Palamo e e tletse.</string>
+    <string name="error_ride_full_accept">Palamo e e tletse - gana kopo kgotsa o golole setulo.</string>
+    <string name="error_no_email">Akhaonto e ga e na aterese ya imeile.</string>
+    <string name="error_not_found">Seo ga se sa le teng - gongwe se phimotswe.</string>
+    <string name="error_not_allowed">Ga o a letlelelwa go dira seo. Fa go tswelela go diragala, tswa o bo o tsene gape.</string>
+    <string name="error_offline">Ga o mo inthaneteng, mme se ga se ise se bolokwe mo founong e.</string>
+    <string name="error_time_passed">Tlhopha nako e e iseng e fete.</string>
+    <string name="error_not_provider">Ke moabi kgotsa mokgweetsi fela yo o ka fetolang buka e.</string>
+    <string name="error_seats">Neela bonnye setulo se le sengwe.</string>
+    <string name="error_rating_range">Selekanyo se tshwanetse go nna magareng ga dinaledi di le 1 le 5.</string>
+    <string name="error_wrong_account">Netefatsa ka akhaonto e o tsenyeng ka yona.</string>
+    <string name="error_choose_reason">Tlhopha lebaka.</string>
+    <string name="error_delete_failed">Ga re a kgona go wetsa go phimola akhaonto ya gago - leka gape.</string>
+    <string name="error_password_check">Ga re a kgona go tlhola lefoko la gago la sephiri. Tlhola kgolagano o leke gape.</string>
+    <string name="error_reset_email">Ga re a kgona go romela imeile ya go busetsa. Tlhola aterese o leke gape.</string>
+    <string name="error_booking_failed">Ga re a kgona go romela buka ya gago. Tlhola kgolagano ya gago o leke gape.</string>
+    <string name="error_booking_transition">Buka eo ga e kake ya fetogela kwa maemong ao.</string>
+    <string name="error_email_password">Tsenya imeile ya gago le lefoko la sephiri.</string>
+    <string name="error_enter_password">Tsenya lefoko la gago la sephiri.</string>
+    <string name="error_slot_clash">O setse o amogetse buka mo ureng e le nngwe ya nako e - e gane kgotsa o fetole e nngwe pele.</string>
+    <string name="error_not_verified">Ke bakgweetsi ba ba netefaditsweng fela ba ba ka neelang dipalamo. Netefadiwa mo Ditlhophong > Netefatso ya mokgweetsi.</string>
+    <string name="error_fingerprint_reset">Go tsena ka monwana go busitswe ka gonne menwana kgotsa sefatlhego sa founo e se fetogile. Tsena ka lefoko la sephiri, o bo o go bulela gape mo Ditlhophong.</string>
+    <string name="error_password_changed">Lefoko la gago la sephiri le fetogile. Tsena ka le lesha, o bo o bulela go tsena ka monwana gape mo Ditlhophong.</string>
+    <string name="error_phone_empty">Tsenya nomoro ya gago ya selefounu.</string>
+    <string name="error_phone_length">Nomoro ya selefounu e na le dinomoro di le 10, sk. 082 123 4567.</string>
+    <string name="error_phone_not_sa">Tsenya nomoro ya Aforika Borwa (e simolola ka 0 kgotsa +27).</string>
+    <string name="error_phone_prefix">Eo ga se nomoro ya selefounu ya Vodacom, MTN, Cell C kgotsa Telkom - tlhola dinomoro tse tharo tsa ntlha (sk. 082, 073, 084, 081).</string>
+    <string name="error_phone_placeholder">Eo ga e lebege e le nomoro ya nnete.</string>
+    <string name="error_load_failed">Ga re a kgona go tsenya se. Tlhola kgolagano ya gago o leke gape.</string>
+    <string name="error_action_failed">Seo ga se a dira. Tlhola kgolagano ya gago o leke gape.</string>
+
+    <!-- Tekolo ya popego: ditshupiso tse di lolea, nako e o bonalang ka yona, beke ya TalkBack -->
+    <string name="services_empty_title">Ga go na ditirelo fa</string>
+    <string name="services_empty_body">Nna wa ntlha - neela sengwe se o se itseng sentle.</string>
+    <string name="services_empty_filtered_title">Ga go na ditirelo tse di tsamaelanang</string>
+    <string name="services_empty_filtered_body">Leka lefoko le lengwe kgotsa setlhopha - kgotsa o neele tirelo e ka bowena.</string>
+    <string name="transport_empty_title">Ga go na dipalamo</string>
+    <string name="transport_empty_body">Neela ya ntlha - baithuti ba bangwe mo tseleng ya gago ba tla e bona.</string>
+    <string name="transport_empty_filtered_title">Ga go na dipalamo tse di tsamaelanang</string>
+    <string name="transport_empty_filtered_body">Leka bophara jo bogolo jwa patlo mo Ditlhophong, kgotsa o neele palamo e ka bowena.</string>
+    <string name="messages_empty_title">Ga go na dipuisano</string>
+    <string name="service_available_when">E a bonala: %1$s</string>
+    <string name="home_day_nothing">%1$s %2$d, ga go sepe se se bukilweng</string>
+    <plurals name="home_day_bookings">
+        <item quantity="one">%1$s %2$d, buka e le %3$d</item>
+        <item quantity="other">%1$s %2$d, dibuka di le %3$d</item>
+    </plurals>
+</resources>

@@ -1,0 +1,18 @@
+# Copy this file to local.properties (already gitignored) and adjust the
+# sdk.dir path to your local Android SDK installation. Android Studio
+# usually generates local.properties automatically the first time you open
+# the project, so you often will not need to create this by hand.
+
+sdk.dir=/Users/YOUR_USERNAME/Library/Android/sdk
+
+# Push notifications: the deployed backend (backend/render.yaml). Leave it out
+# and the app still works, with notifications only while it is running.
+# COLLECTIVE_API_URL=https://collective-api.onrender.com/
+
+# Signed release APK (Build > Generate Signed Bundle/APK creates the keystore).
+# The path is relative to android/app/, or absolute. Keep the keystore and these
+# passwords out of git - *.jks and *.keystore are already ignored.
+# COLLECTIVE_KEYSTORE_FILE=collective-release.jks
+# COLLECTIVE_KEYSTORE_PASSWORD=
+# COLLECTIVE_KEY_ALIAS=collective
+# COLLECTIVE_KEY_PASSWORD=

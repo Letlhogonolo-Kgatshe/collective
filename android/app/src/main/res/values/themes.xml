@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme: the Activity hosts a single Compose UI, so
+         this theme mainly sets the window/status-bar backdrop before
+         Compose (ui/theme/Theme.kt) takes over styling. -->
+    <style name="Theme.Collective" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/collective_background</item>
+        <item name="android:statusBarColor" tools:targetApi="l">@color/collective_background</item>
+        <item name="android:navigationBarColor" tools:targetApi="l">@color/collective_background</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="23">false</item>
+    </style>
+
+    <!-- Launch theme: the system splash (core-splashscreen) on brand violet with
+         the hands logo, then the normal theme. Replaces a second, custom splash. -->
+    <style name="Theme.Collective.Starting" parent="Theme.SplashScreen.IconBackground">
+        <item name="windowSplashScreenBackground">@color/collective_primary</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_icon</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/white</item>
+        <item name="postSplashScreenTheme">@style/Theme.Collective</item>
+    </style>
+</resources>

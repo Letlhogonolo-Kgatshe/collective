@@ -1,0 +1,89 @@
+name: CI
+
+on:
+  # Every push, on any branch, is built and tested; pull requests into main too.
+  push:
+  pull_request:
+    branches: [main]
+
+jobs:
+  backend:
+    name: Backend (Node/Express API)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: backend/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Type-check
+        run: npx tsc --noEmit -p tsconfig.json
+
+      - name: Run tests (self-contained fake Firestore/Auth - no secrets needed)
+        run: npm run test:ci
+
+      - name: Build
+        run: npm run build
+
+  android:
+    name: Android (Kotlin/Compose app)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: android
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "17"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          accept-android-sdk-licenses: true
+          packages: "platform-tools platforms;android-35 build-tools;35.0.0"
+
+      - name: Enable Gradle wrapper caching
+        uses: gradle/actions/setup-gradle@v4
+
+      # Firebase config is a per-developer secret (gitignored) - CI swaps in
+      # the checked-in placeholder so the google-services Gradle plugin has
+      # a well-formed file to parse. This is enough to compile and run unit
+      # tests; it is not a real Firebase project, so anything requiring an
+      # actual backend/Firebase round-trip belongs in the backend Jest suite
+      # or a manual QA pass on a physical device, not this job.
+      - name: Provide placeholder Firebase config
+        run: cp app/google-services.json.example app/google-services.json
+
+      # Belt-and-suspenders alongside fixing the tracked file mode below:
+      # a Windows checkout/commit can lose the executable bit on gradlew
+      # again in the future, and this keeps that from breaking CI.
+      - name: Make Gradle wrapper executable
+        run: chmod +x ./gradlew
+
+      - name: Run unit tests
+        run: ./gradlew testDebugUnitTest --console=plain --stacktrace
+
+      - name: Upload test reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-unit-test-results
+          path: android/app/build/reports/tests/testDebugUnitTest/
+          if-no-files-found: ignore

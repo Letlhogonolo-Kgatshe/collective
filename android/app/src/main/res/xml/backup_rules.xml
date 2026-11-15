@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   Do not back up locally-cached auth tokens or Room offline-cache data -
+   they should be re-derived from a fresh sign-in / server sync instead.
+-->
+<full-backup-content>
+    <exclude domain="sharedpref" path="."/>
+    <exclude domain="database" path="."/>
+</full-backup-content>

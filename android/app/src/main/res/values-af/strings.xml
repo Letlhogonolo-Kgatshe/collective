@@ -1,0 +1,604 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Afrikaans translations (POE multi-language requirement).
+  NOTE: These are AI-assisted translations produced during development.
+  Before final submission, have a fluent Afrikaans speaker review them for
+  natural phrasing and campus/tech terminology - flag this in your AI
+  Usage Write-up per the POE's AI declaration requirement.
+-->
+<resources>
+    <string name="app_name">Collective</string>
+    <string name="notification_channel_id">collective_default_channel</string>
+    <string name="notification_channel_name">Collective-opdaterings</string>
+
+    <string name="action_continue">Gaan voort</string>
+    <string name="action_cancel">Kanselleer</string>
+    <string name="action_ok">OK</string>
+    <string name="action_save">Stoor</string>
+    <string name="action_retry">Probeer weer</string>
+    <string name="action_search">Soek</string>
+    <string name="action_send">Stuur</string>
+    <string name="action_book_now">Bespreek nou</string>
+    <string name="action_message">Boodskap</string>
+    <string name="action_logout">Teken uit</string>
+    <string name="action_edit">Wysig</string>
+    <string name="action_delete">Verwyder</string>
+    <string name="action_offer_service">Bied diens aan</string>
+    <string name="action_offer_ride">Bied rit aan</string>
+    <string name="action_join">Sluit aan</string>
+    <string name="action_book">Bespreek</string>
+    <string name="loading">Laai tans…</string>
+    <string name="error_generic">Iets het verkeerd geloop. Probeer asseblief weer.</string>
+    <string name="error_network">Geen internetverbinding nie. Gestoorde data word gewys.</string>
+    <string name="empty_state_generic">Nog niks hier nie.</string>
+
+    <string name="login_title">Welkom terug</string>
+    <string name="login_subtitle">Die kampusmark, gemaak vir studente</string>
+    <string name="login_email_label">Studente-epos / Gebruikersnaam</string>
+    <string name="login_password_label">Wagwoord</string>
+    <string name="login_button">Teken in</string>
+    <string name="login_sso_google">Gaan voort met Google (SSO)</string>
+    <string name="login_no_account">Geen rekening nie?</string>
+    <string name="login_register_link">Registreer hier</string>
+    <string name="login_biometric_prompt_title">Ontsluit Collective</string>
+    <string name="login_biometric_prompt_subtitle">Gebruik jou vingerafdruk of gesig om vinniger aan te teken</string>
+    <string name="login_use_biometric">Teken aan met biometrie</string>
+
+    <string name="register_title">Skep jou rekening</string>
+    <string name="register_first_name">Voornaam</string>
+    <string name="register_last_name">Van</string>
+    <string name="register_university">Universiteit</string>
+    <string name="register_email">Studente-epos</string>
+    <string name="register_phone">Telefoonnommer</string>
+    <string name="register_password">Wagwoord</string>
+    <string name="register_confirm_password">Bevestig wagwoord</string>
+    <string name="register_password_hint">Ten minste 8 karakters, met hoof- en kleinletters, \'n syfer en \'n simbool</string>
+    <string name="register_button">Skep rekening</string>
+    <string name="register_have_account">Het jy reeds \'n rekening?</string>
+    <string name="register_login_link">Teken in</string>
+
+    <string name="home_greeting">Goeiedag, %1$s</string>
+    <string name="home_search_placeholder">Soek dienste of mense</string>
+    <string name="home_nearby_services">Dienste naby jou</string>
+    <string name="home_see_all">Sien alles</string>
+    <string name="home_need_transport">Benodig jy vervoer?</string>
+    <string name="home_find_ride">Vind \'n rit</string>
+    <string name="home_recommended">Aanbeveel vir jou</string>
+    <string name="home_quick_actions">Vinnige aksies</string>
+    <string name="home_action_offer_service">Bied diens aan</string>
+    <string name="home_action_find_ride">Vind rit</string>
+
+    <string name="nav_home">Tuis</string>
+    <string name="nav_services">Dienste</string>
+    <string name="nav_transport">Vervoer</string>
+    <string name="nav_messages">Boodskappe</string>
+    <string name="nav_profile">Profiel</string>
+
+    <string name="services_title">Dienste</string>
+    <string name="services_search_placeholder">Soek dienste, studente…</string>
+    <string name="services_category_all">Alles</string>
+    <string name="services_category_academic">Akademies</string>
+    <string name="services_category_tech">Tegnologie</string>
+    <string name="services_category_creative">Kreatief</string>
+    <string name="services_category_errands">Boodskappe</string>
+    <string name="services_category_other">Ander</string>
+    <string name="services_available">Nou beskikbaar</string>
+    <string name="services_busy">Besig</string>
+    <string name="services_create_title">Bied \'n nuwe diens aan</string>
+    <string name="services_field_title">Dienstitel</string>
+    <string name="services_field_description">Beskrywing</string>
+    <string name="services_field_category">Kategorie</string>
+    <string name="services_field_price">Prys (R)</string>
+    <string name="services_field_availability">Beskikbaarheid</string>
+    <string name="services_detail_skills">Vaardighede</string>
+    <string name="services_detail_reviews">Resensies</string>
+
+    <string name="transport_title">Vervoer</string>
+    <string name="transport_tab_route">Roete</string>
+    <string name="transport_tab_carpool">Saamry</string>
+    <string name="transport_from">Van</string>
+    <string name="transport_to">Na</string>
+    <string name="transport_students_driving_today">%1$d studente ry vandag</string>
+    <string name="transport_seats_left">%1$d sitplekke oor</string>
+    <string name="transport_offer_ride_title">Bied \'n rit aan</string>
+    <string name="transport_field_pickup">Opleeplek</string>
+    <string name="transport_field_destination">Bestemming</string>
+    <string name="transport_field_date">Datum</string>
+    <string name="transport_field_time">Tyd</string>
+    <string name="transport_field_seats">Beskikbare sitplekke</string>
+    <string name="transport_field_price">Prys per sitplek (R)</string>
+    <string name="transport_offline_banner">Jy is vanlyn. Jou laaste gestoorde ritte word gewys — hulle sal sinkroniseer sodra jy weer aanlyn is.</string>
+    <string name="transport_booking_confirmed">Sitplek aangevra - wag vir die bestuurder se goedkeuring</string>
+    <string name="transport_booking_failed">Kon nie die rit bespreek nie: %1$s</string>
+    <string name="transport_delete_confirm_title">Verwyder hierdie rit-aanbod?</string>
+    <string name="transport_delete_confirm_message">Dit verwyder dit vir almal, insluitend enigiemand wat reeds \'n sitplek bespreek het. Dit kan nie ontdaan word nie.</string>
+
+    <string name="messages_title">Boodskappe</string>
+    <string name="messages_search_placeholder">Soek boodskappe…</string>
+    <string name="messages_empty">Nog geen gesprekke nie. Bespreek \'n diens of rit om te begin gesels.</string>
+    <string name="messages_input_placeholder">Tik \'n boodskap</string>
+
+    <string name="profile_title">Profiel</string>
+    <string name="profile_stat_services">Dienste</string>
+    <string name="profile_stat_rides">Ritte</string>
+    <string name="profile_stat_reviews">Resensies</string>
+    <string name="profile_skills">Vaardighede</string>
+    <string name="profile_transport_role">Vervoerrol</string>
+    <string name="profile_role_driver">Bestuurder</string>
+    <string name="profile_role_passenger">Passasier</string>
+    <string name="profile_role_both">Albei</string>
+    <string name="profile_badges">Kentekens</string>
+    <string name="profile_points">%1$d punte</string>
+    <string name="profile_notification_settings">Kennisgewinginstellings</string>
+    <string name="profile_edit_title">Wysig profiel</string>
+
+    <string name="settings_title">Instellings</string>
+    <string name="settings_language">Taal</string>
+    <string name="settings_language_english">Engels</string>
+    <string name="settings_language_setswana">Setswana</string>
+    <string name="settings_language_afrikaans">Afrikaans</string>
+    <string name="settings_notifications">Stootkennisgewings</string>
+    <string name="settings_biometrics">Teken aan met vingerafdruk of gesig</string>
+    <string name="settings_offline_mode">Vanlynmodus</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_about">Oor Collective</string>
+
+    <string name="badge_unlocked_title">Kenteken ontsluit!</string>
+    <string name="badge_first_trade">Eerste Transaksie</string>
+    <string name="badge_community_builder">Gemeenskapsbouer</string>
+    <string name="badge_road_warrior">Padkryger</string>
+    <string name="badge_five_star">Vyf Ster</string>
+
+    <string name="history_title">Transaksiegeskiedenis</string>
+    <string name="history_total_saved">Totaal bespaar: R%1$.2f</string>
+    <string name="history_empty">Nog geen transaksies nie.</string>
+    <string name="history_my_bookings">My besprekings</string>
+    <string name="history_requests">Versoeke aan my</string>
+    <string name="history_requests_empty">Niemand het nog jou dienste of ritte bespreek nie.</string>
+    <string name="booking_accept">Aanvaar</string>
+    <string name="booking_decline">Weier</string>
+    <string name="booking_mark_completed">Merk as voltooi</string>
+    <string name="booking_delete_confirm_title">Verwyder hierdie bespreking?</string>
+    <string name="booking_delete_confirm_message">Dit verwyder dit uit jou en die ander persoon se geskiedenis. Dit kan nie ontdaan word nie.</string>
+    <string name="admin_title">Alle gebruikers</string>
+    <string name="admin_summary">%1$d studente · %2$d dienste · %3$d ritte</string>
+    <string name="admin_search_placeholder">Soek naam, e-pos of universiteit…</string>
+    <string name="admin_field_user_id">Gebruiker-ID</string>
+    <string name="admin_field_points">Punte</string>
+    <string name="admin_field_listings">Lyste</string>
+    <string name="admin_field_devices">Geregistreerde toestelle</string>
+    <string name="error_fill_all_fields">Vul asseblief alle velde in</string>
+    <string name="error_enter_email_password">Voer jou e-pos en wagwoord in</string>
+    <string name="services_rate_provider">Gradeer hierdie verskaffer</string>
+    <string name="profile_skills_placeholder">Python, Afrigting, Grafiese Ontwerp</string>
+    <string name="offline_showing_saved">Kan nie die bediener bereik nie – gestoorde data word gewys</string>
+    <string name="action_back">Terug</string>
+    <string name="offline_global_banner">Jy is vanlyn – gestoorde data word gewys. Veranderinge laai op sodra jy weer verbind.</string>
+    <string name="messages_sending">Stuur tans…</string>
+    <string name="messages_start_conversation">Nog geen boodskappe nie – sê hallo!</string>
+    <string name="transport_no_matches">Geen ritte pas by daardie plekke nie.</string>
+    <string name="transport_your_ride">Jou rit</string>
+    <string name="service_booking_confirmed">Bespreking aangevra – wag vir die verskaffer se goedkeuring</string>
+    <string name="services_own_listing">Dit is jou eie diens</string>
+    <string name="services_delete_confirm_title">Verwyder hierdie diens?</string>
+    <string name="services_delete_confirm_message">Dit verwyder die lys vir almal. Dit kan nie ontdaan word nie.</string>
+    <string name="services_rate_hint">Jy kan hierdie verskaffer gradeer sodra hulle jou bespreking voltooi het – via Profiel → Transaksiegeskiedenis.</string>
+
+    <string name="login_forgot_password">Wagwoord vergeet?</string>
+    <string name="login_or">of</string>
+    <string name="reset_title">Herstel jou wagwoord</string>
+    <string name="reset_message">Voer die e-posadres in waarmee jy geregistreer het, en ons stuur vir jou \'n skakel om \'n nuwe wagwoord te kies.</string>
+    <string name="reset_send">Stuur skakel</string>
+    <string name="reset_sent">As daar \'n rekening vir %1$s bestaan, is \'n herstelskakel op pad. Kyk in jou inkassie (en gemorspos).</string>
+
+    <string name="settings_section_account">Rekening</string>
+    <string name="settings_edit_profile_hint">Naam, universiteit, foon en vaardighede</string>
+    <string name="settings_reset_password">Verander wagwoord</string>
+    <string name="settings_reset_sent">Herstelskakel gestuur na %1$s</string>
+    <string name="settings_blocked_users">Geblokkeerde mense</string>
+    <string name="settings_blocked_users_hint">Mense wat jou nie kan boodskap nie</string>
+    <string name="settings_sign_out_confirm">Teken uit by Collective?</string>
+    <string name="settings_section_appearance">Voorkoms</string>
+    <string name="settings_theme_system">Stelsel</string>
+    <string name="settings_theme_light">Lig</string>
+    <string name="settings_theme_dark">Donker</string>
+    <string name="settings_section_transport">Vervoer</string>
+    <string name="settings_ride_radius">Soekradius vir ritte</string>
+    <string name="settings_ride_radius_hint">Hoe naby \'n rit se oplaai- of aflaaipunt moet wees aan die plek wat jy kies</string>
+    <string name="settings_km">%1$d km</string>
+    <string name="settings_version">Weergawe</string>
+    <string name="blocked_empty">Jy het niemand geblokkeer nie.</string>
+
+    <string name="messages_edited">Gewysig</string>
+    <string name="messages_unknown_student">Collective-student</string>
+    <string name="chat_more">Meer opsies</string>
+    <string name="chat_edit">Wysig</string>
+    <string name="chat_editing">Wysig boodskap</string>
+    <string name="chat_delete_confirm_title">Verwyder hierdie boodskap?</string>
+    <string name="chat_delete_confirm_message">Dit sal vir julle albei verwyder word.</string>
+    <string name="chat_deleted_notice">Boodskap verwyder</string>
+    <string name="chat_block">Blokkeer</string>
+    <string name="chat_unblock">Ontblokkeer</string>
+    <string name="chat_block_confirm_title">Blokkeer %1$s?</string>
+    <string name="chat_block_confirm_message">Nie een van julle sal die ander kan boodskap nie. Jy kan hulle enige tyd ontblokkeer in Instellings → Geblokkeerde mense.</string>
+    <string name="chat_blocked_banner">Jy het hierdie persoon geblokkeer.</string>
+    <string name="chat_blocked_notice">Geblokkeer. Jy sal nie boodskappe van hulle kry nie.</string>
+    <string name="chat_unblocked_notice">Ontblokkeer</string>
+    <string name="chat_report_user">Rapporteer gebruiker</string>
+    <string name="chat_report_message">Rapporteer boodskap</string>
+    <string name="report_title">Rapporteer aan Collective</string>
+    <string name="report_details_hint">Enigiets anders wat ons moet weet? (opsioneel)</string>
+    <string name="report_send">Stuur verslag</string>
+    <string name="report_sent">Verslag gestuur. Dankie dat jy Collective veilig hou.</string>
+    <string name="report_reason_spam">Gemorspos</string>
+    <string name="report_reason_harassment">Teistering of afknouery</string>
+    <string name="report_reason_scam">Swendelary of bedrog</string>
+    <string name="report_reason_inappropriate">Onvanpaste inhoud</string>
+    <string name="report_reason_other">Iets anders</string>
+
+    <string name="transport_full">Vol</string>
+    <string name="booking_status_pending">Hangende</string>
+    <string name="booking_status_accepted">Aanvaar</string>
+    <string name="booking_status_declined">Afgewys</string>
+    <string name="booking_status_completed">Voltooi</string>
+    <string name="history_points_earned">+%1$d punte vir voltooide besprekings</string>
+    <string name="history_you_rated">Jy het %1$d★ gegee</string>
+    <string name="history_waiting_for_provider">Wag vir die verskaffer om te reageer</string>
+    <string name="history_rate_stars">Gee %1$d sterre</string>
+    <string name="profile_level">Vlak %1$d</string>
+
+    <string name="phone_hint">Suid-Afrikaanse selfoon, bv. 082 123 4567</string>
+    <string name="phone_network_detected">%1$s · %2$s-nommer</string>
+
+    <string name="chat_delete_choice_message">Verwyder dit vir almal in hierdie gesprek, of net uit jou eie aansig?</string>
+    <string name="chat_delete_for_me_message">Dit word net uit jou aansig verwyder. Die ander persoon sien dit steeds.</string>
+    <string name="chat_delete_for_everyone">Verwyder vir almal</string>
+    <string name="chat_delete_for_me">Verwyder vir my</string>
+
+    <string name="transport_type_trip">Eenmalige rit</string>
+    <string name="transport_type_carpool">Gereelde saamry</string>
+    <string name="transport_route_hint">Eenmalige ritte op \'n vaste datum – bespreek \'n sitplek vir daardie rit.</string>
+    <string name="transport_carpool_hint">Gereelde gedeelde pendelritte op vaste dae – sluit aan om elke keer saam te ry.</string>
+    <string name="transport_days">Ry op</string>
+    <string name="transport_pick_days_error">Kies ten minste een dag waarop die saamry ry</string>
+    <string name="transport_every_weekday">Elke weeksdag</string>
+    <string name="transport_every_day">Elke dag</string>
+    <string name="transport_every">Elke %1$s</string>
+    <string name="transport_departed">Vertrek</string>
+    <string name="transport_my_location">My ligging</string>
+    <string name="transport_trip_count">%1$d ritte</string>
+    <string name="transport_carpool_count">%1$d saamry-groepe</string>
+    <string name="transport_within_km">binne %1$d km</string>
+    <string name="day_mon">Ma</string>
+    <string name="day_tue">Di</string>
+    <string name="day_wed">Wo</string>
+    <string name="day_thu">Do</string>
+    <string name="day_fri">Vr</string>
+    <string name="day_sat">Sa</string>
+    <string name="day_sun">So</string>
+
+    <string name="settings_section_notifications">Kennisgewings</string>
+    <string name="settings_ride_full_alerts">Kennisgewing as rit vol is</string>
+    <string name="settings_ride_full_alerts_hint">Laat weet my wanneer elke sitplek op \'n rit wat ek aanbied, gevat is</string>
+    <string name="notif_ride_full_title">Jou rit is vol</string>
+    <string name="notif_ride_full_body">Elke sitplek op %1$s is gevat.</string>
+
+    <string name="history_none_with_status">Geen besprekings met hierdie status nie.</string>
+    <string name="history_sort_newest">Nuutste</string>
+    <string name="history_sort_oldest">Oudste</string>
+    <string name="history_booked_on">Bespreek %1$s</string>
+
+    <string name="messages_sent">Gestuur</string>
+    <string name="messages_read">Gelees</string>
+
+    <string name="trip_share">Deel rit</string>
+    <string name="trip_no_phone">geen nommer gedeel nie</string>
+    <string name="trip_share_passenger">Ek ry saam met %1$s op Collective: %2$s, %3$s. Bestuurder se nommer: %4$s.</string>
+    <string name="trip_share_driver">Ek gee vir %1$s \'n saamrit op Collective: %2$s, %3$s. Passasier se nommer: %4$s.</string>
+    <string name="trip_share_location">My ligging: %1$s</string>
+    <string name="sos_button">SOS</string>
+    <string name="sos_title">Noodhulp</string>
+    <string name="sos_subtitle">Niks word gebel of gestuur voordat jy dit in die volgende app bevestig nie.</string>
+    <string name="sos_call_112">Bel 112</string>
+    <string name="sos_call_112_hint">Noodnommer - werk op enige netwerk, selfs sonder lugtyd</string>
+    <string name="sos_call_saps">Bel 10111</string>
+    <string name="sos_call_saps_hint">SAPD-polisie-noodlyn</string>
+    <string name="sos_text_contact">SMS %1$s</string>
+    <string name="sos_text_contact_hint">Stuur jou noodkontak die ritbesonderhede en jou ligging</string>
+    <string name="sos_no_contact">Voeg \'n noodkontak by in Instellings → Veiligheid om hulle van hier af te SMS</string>
+    <string name="sos_sms_body">SOS - ek het hulp nodig. Ek is op \'n Collective-saamrit: %1$s, %2$s, met %3$s (%4$s).</string>
+    <string name="settings_section_safety">Veiligheid</string>
+    <string name="settings_emergency_contact">Noodkontak</string>
+    <string name="settings_emergency_contact_hint">Wie die SOS-knoppie tydens \'n rit SMS</string>
+    <string name="settings_emergency_contact_explain">Net op hierdie foon gestoor - nooit opgelaai nie. Die SOS-knoppie kan hierdie persoon jou ritbesonderhede en ligging stuur.</string>
+    <string name="settings_emergency_contact_name">Naam</string>
+
+    <string name="lock_title">Collective is gesluit</string>
+    <string name="lock_message">Gebruik jou vingerafdruk of gesig om voort te gaan.</string>
+    <string name="lock_unlock">Ontsluit</string>
+    <string name="lock_use_password">Gebruik eerder wagwoord</string>
+    <string name="settings_biometrics_hint">Voeg \'n vingerafdruk-opsie by die aanmeldskerm</string>
+    <string name="settings_biometrics_unavailable">Benodig \'n vingerafdruk (of veilige gesigsontsluiting) in jou foon se instellings</string>
+    <string name="settings_biometrics_confirm">Bevestig dis jy om vingerafdruk-aanmelding aan te skakel</string>
+    <string name="settings_biometrics_password_explain">Voer jou wagwoord een keer in. Dit word op hierdie foon gestoor, geïnkripteer met \'n sleutel wat net jou vingerafdruk kan ontsluit.</string>
+    <string name="settings_reopen_lock">Sluit ook wanneer die app weer oopmaak</string>
+    <string name="settings_reopen_lock_hint">Vra vir jou vingerafdruk as jy na meer as \'n minuut terugkom</string>
+    <string name="login_fingerprint">Teken aan met vingerafdruk</string>
+    <string name="login_fingerprint_as">as %1$s</string>
+
+    <string name="settings_delete_account">Verwyder rekening</string>
+    <string name="settings_delete_account_hint">Verwyder jou rekening en data permanent</string>
+    <string name="delete_account_title">Dit kan nie ontdaan word nie</string>
+    <string name="delete_account_what_goes">Om jou rekening te verwyder, verwyder: jou aanmelding, naam, e-pos, foonnommer, universiteit en vaardighede, elke diens en rit wat jy aangebied het, elke bespreking waarby jy betrokke is (aanvaarde sitplekke word teruggegee), die boodskappe wat jy gestuur het, en jou geblokkeerde lys.</string>
+    <string name="delete_account_what_stays">\'n Anonieme rekord van jou punte en graderings word gehou sodat dit nie herstel kan word deur weer aan te sluit nie. Boodskappe wat ander vir jou gestuur het, bly in hulle geselsies sonder jou naam. Verslae wat jy gemaak het, bly by die admin.</string>
+    <string name="delete_account_type_to_confirm">Tik %1$s om te bevestig</string>
+    <string name="delete_account_button">Verwyder my rekening</string>
+    <string name="delete_account_button_google">Bevestig met Google en verwyder</string>
+
+    <string name="intro_services_title">Vind studentedienste</string>
+    <string name="intro_services_body">Klasgee, tegniese hulp, ontwerp en boodskappe van studente op jou kampus - of bied jou eie vaardighede aan.</string>
+    <string name="intro_rides_title">Deel ritte veilig</string>
+    <string name="intro_rides_body">Eenmalige ritte en gereelde saamry in Kaapstad, met Deel rit en \'n SOS-knoppie op elke aanvaarde rit.</string>
+    <string name="intro_points_title">Verdien punte en kentekens</string>
+    <string name="intro_points_body">Elke voltooide bespreking, diens en rit verdien punte. Gradeer die mense met wie jy werk om die gemeenskap eerlik te hou.</string>
+    <string name="intro_skip">Slaan oor</string>
+    <string name="intro_next">Volgende</string>
+    <string name="intro_get_started">Begin</string>
+    <string name="settings_show_intro">Wys die inleiding weer</string>
+
+    <string name="reviews_title">Resensies · %1$s</string>
+    <string name="reviews_none_yet">Nog geen resensies nie.</string>
+    <string name="reviews_count">%1$d resensies</string>
+    <string name="review_comment_hint">Sê hoe dit gegaan het (opsioneel)</string>
+    <string name="review_submit">Stuur gradering</string>
+    <string name="profile_my_reviews">My resensies</string>
+
+    <string name="booking_slot_title">Bespreek %1$s</string>
+    <string name="booking_slot_availability">Gewoonlik beskikbaar: %1$s</string>
+    <string name="booking_slot_note">Nota aan die verskaffer (opsioneel)</string>
+    <string name="booking_slot_past">Daardie tyd is reeds verby.</string>
+    <string name="booking_slot_request">Vra bespreking aan</string>
+    <string name="history_slot">Vir %1$s</string>
+
+    <string name="driver_verified_badge">Geverifieerde bestuurder</string>
+    <string name="driver_title">Geverifieerde bestuurder</string>
+    <string name="driver_settings_hint">Kry \'n geverifieerde kenteken op die ritte wat jy aanbied</string>
+    <string name="driver_submit">Stuur vir verifikasie</string>
+    <string name="driver_update">Werk besonderhede by</string>
+    <string name="driver_car_heading">Jou motor</string>
+    <string name="driver_make">Fabrikaat (bv. Volkswagen)</string>
+    <string name="driver_model">Model (bv. Polo)</string>
+    <string name="driver_colour">Kleur</string>
+    <string name="driver_plate">Registrasieplaat</string>
+    <string name="driver_licence_expiry">Vervaldatum van rybewys</string>
+    <string name="driver_privacy_note">Niks word opgelaai nie. Jou dokumente word net persoonlik nagegaan, en passasiers sien net jou motor en die kenteken.</string>
+    <string name="driver_status_none">Nie geverifieer nie</string>
+    <string name="driver_status_none_body">Voeg jou motor hieronder by en stuur dit vir verifikasie om \'n kenteken op jou ritte te kry.</string>
+    <string name="driver_status_pending">Wag vir jou persoonlike kontrole</string>
+    <string name="driver_status_pending_body">Bring jou rybewys en jou motor se lisensieskyf (of registrasiepapiere) na die kampus se admin-kantoor. Sodra hulle dit nagegaan het, kry jy die kenteken.</string>
+    <string name="driver_status_verified">Jy is \'n geverifieerde bestuurder</string>
+    <string name="driver_status_verified_body">Passasiers sien die kenteken en jou motor op elke rit wat jy aanbied. As jy jou motor se besonderhede verander, moet dit weer nagegaan word.</string>
+    <string name="driver_status_expired">Jou rybewys se datum is verby</string>
+    <string name="driver_status_expired_body">Werk die vervaldatum van jou nuwe rybewys by en bring dit om weer nagegaan te word.</string>
+    <string name="driver_status_rejected">Nie goedgekeur nie</string>
+    <string name="driver_status_rejected_body">Maak die besonderhede hieronder reg en stuur dit weer, en bring dan jou dokumente in.</string>
+    <string name="driver_reject_reason">Rede: %1$s</string>
+    <string name="driver_withdraw">Hou op om \'n geverifieerde bestuurder te wees</string>
+    <string name="trip_share_vehicle">Motor: %1$s</string>
+    <string name="admin_tab_drivers">Bestuurders (%1$d)</string>
+    <string name="admin_drivers_empty">Geen bestuurders wag om nagegaan te word nie.</string>
+    <string name="admin_driver_car">Motor</string>
+    <string name="admin_driver_check">Gaan die rybewys (naam, foto, vervaldatum) en die motor se lisensieskyf teen hierdie besonderhede na voordat jy goedkeur.</string>
+    <string name="admin_driver_approve">Keur goed</string>
+    <string name="admin_driver_reject_title">%1$s nie goedkeur nie?</string>
+    <string name="admin_driver_reject_reason">Rede (word aan die bestuurder gewys)</string>
+
+    <string name="admin_tab_users">Gebruikers</string>
+    <string name="admin_tab_reports">Verslae (%1$d)</string>
+    <string name="admin_reports_empty">Geen oop verslae nie.</string>
+    <string name="admin_report_by">Gerapporteer deur</string>
+    <string name="admin_report_when">Wanneer</string>
+    <string name="admin_report_details">Besonderhede</string>
+    <string name="admin_report_message">Boodskap</string>
+    <string name="admin_report_dismiss">Maak toe</string>
+
+    <!-- Groep 4 + herontwerp: aanmeldopsies -->
+    <string name="login_option_google">Google</string>
+    <string name="login_option_fingerprint">Vingerafdruk</string>
+
+    <!-- Tuis -->
+    <string name="home_today">Vandag, %1$s</string>
+    <string name="home_signed_up">Ingeskryf</string>
+    <string name="home_nothing_booked">Nog niks bespreek nie</string>
+    <string name="home_find_something">Vind \'n diens of \'n rit om te begin</string>
+    <string name="home_your_plan">Jou plan</string>
+    <string name="home_nothing_on">Niks bespreek vir %1$s nie</string>
+    <string name="home_block_bookings">Besprekings</string>
+    <string name="home_requests_waiting">versoeke wag op jou</string>
+    <string name="home_my_pending">%1$d van joune wag nog</string>
+    <string name="home_block_transport">Vervoer</string>
+    <string name="home_rides_available">%1$d ritte aangebied</string>
+
+    <!-- Transaksiegeskiedenis -->
+    <string name="history_tab_active">Aktief (%1$d)</string>
+    <string name="history_tab_past">Verby (%1$d)</string>
+    <string name="history_past_rides">Vorige ritte</string>
+    <string name="history_past_rides_empty">Nog geen voltooide ritte nie.</string>
+    <string name="history_past_services">Vorige dienste</string>
+    <string name="history_past_services_empty">Nog geen voltooide diensbesprekings nie.</string>
+    <string name="history_with">met %1$s</string>
+    <string name="history_from">van %1$s</string>
+    <string name="history_just_now">Nou net</string>
+
+    <!-- Diensbespreking -->
+    <string name="service_detail_title">Diens</string>
+    <string name="service_view">Sien diens</string>
+    <string name="service_stat_rating">Gradering</string>
+    <string name="service_stat_reviews">Resensies</string>
+    <string name="service_stat_availability">Beskikbaar</string>
+    <string name="service_about">Oor</string>
+    <string name="service_select_date">Kies datum</string>
+    <string name="service_select_time">Kies tyd</string>
+    <string name="service_fee">Prys</string>
+    <string name="service_pick_time">Kies \'n tyd</string>
+    <string name="service_book">Bespreek</string>
+    <string name="service_review_title">Hersien bespreking</string>
+    <string name="service_review_subtitle">Kontroleer die besonderhede voordat jy die versoek stuur.</string>
+    <string name="service_review_provider">Verskaffer</string>
+    <string name="service_review_details">Besprekingsbesonderhede</string>
+    <string name="service_review_payment">Betalingsopsomming</string>
+    <string name="service_change">Verander</string>
+    <string name="service_booking_fee">Besprekingsfooi</string>
+    <string name="service_total">Totaal</string>
+    <string name="service_pay_in_person">Jy betaal die verskaffer direk wanneer julle ontmoet. Collective vra nooit vir kaartbesonderhede nie.</string>
+    <string name="service_confirm_booking">Bevestig bespreking</string>
+    <string name="service_done_title">Bespreking aangevra!</string>
+    <string name="service_done_body">Jou versoek is by %1$s. Jy kry \'n kennisgewing wanneer hulle dit aanvaar.</string>
+    <string name="service_booking_ref">Bespreking #%1$s</string>
+    <string name="service_view_bookings">Sien my besprekings</string>
+    <string name="service_go_home">Gaan na Tuis</string>
+    <string name="services_edit_title">Wysig diens</string>
+
+    <!-- Rekening uitvee -->
+    <string name="delete_account_heading">Vee jou rekening uit</string>
+    <string name="delete_account_intro">Om jou rekening uit te vee is permanent - jy sal nie jou data kan terugkry nie.</string>
+    <string name="delete_account_you_have">Jy het %1$d punte, %2$d kentekens en %3$d resensies. As jy jou rekening uitvee, is hulle vir altyd weg. Is jy seker?</string>
+    <string name="delete_account_go_back">Nee, gaan terug</string>
+    <string name="delete_account_continue">Ja, gaan voort</string>
+
+    <!-- Bestuurderverifikasie: herroep -->
+    <string name="driver_status_revoked">Verifikasie herroep</string>
+    <string name="driver_status_revoked_body">Die admin het jou geverifieerde kenteken weggeneem, so jy kan vir nou nie ritte aanbied nie. Kontroleer jou besonderhede hieronder en stuur dit weer om nagegaan te word.</string>
+    <string name="admin_driver_revoke">Herroep</string>
+    <string name="admin_driver_revoke_title">Herroep %1$s se verifikasie?</string>
+    <string name="admin_drivers_waiting">Wag vir hul kontrole</string>
+    <string name="admin_drivers_verified">Geverifieerde bestuurders (%1$d)</string>
+    <string name="admin_drivers_verified_empty">Nog geen geverifieerde bestuurders nie.</string>
+    <string name="offer_ride_not_verified_title">Slegs geverifieerde bestuurders</string>
+    <string name="offer_ride_not_verified_body">Om passasiers veilig te hou, kan slegs bestuurders wie se lisensie en motor deur die admin nagegaan is, ritte aanbied.</string>
+    <string name="offer_ride_get_verified">Word geverifieer</string>
+
+    <!-- Vervoerroete -->
+    <string name="transport_route_estimate">(skatting)</string>
+
+    <!-- Kennisgewings -->
+    <string name="channel_bookings">Besprekingsversoeke en antwoorde</string>
+    <string name="channel_messages">Boodskappe</string>
+    <string name="channel_reviews">Resensies</string>
+    <string name="channel_reminders">Vertrekherinneringe</string>
+    <string name="notif_request_title">Nuwe besprekingsversoek</string>
+    <string name="notif_request_body">%1$s wil %2$s bespreek</string>
+    <string name="notif_request_body_slot">%1$s wil %2$s bespreek op %3$s</string>
+    <string name="notif_accepted_title">Bespreking aanvaar</string>
+    <string name="notif_accepted_body">%1$s het jou bespreking aanvaar: %2$s</string>
+    <string name="notif_declined_title">Bespreking afgekeur</string>
+    <string name="notif_declined_body">%1$s het jou bespreking afgekeur: %2$s</string>
+    <string name="notif_messages_title">%1$s (%2$d nuwe boodskappe)</string>
+    <string name="notif_review_title">Nuwe resensie</string>
+    <string name="notif_review_body">Jy het %1$d★ gekry - \"%2$s\"</string>
+    <string name="notif_review_body_stars">Jy het %1$d★ gekry vir \'n voltooide bespreking</string>
+    <string name="notif_a_service">\'n diens</string>
+    <string name="notif_a_ride">\'n rit</string>
+    <string name="reminder_lead_30">oor 30 minute</string>
+    <string name="reminder_lead_60">oor 1 uur</string>
+    <string name="reminder_lead_120">oor 2 uur</string>
+    <string name="reminder_title_passenger">Jou rit vertrek %1$s</string>
+    <string name="reminder_body_passenger">%1$s om %2$s · %3$s</string>
+    <string name="reminder_title_driver">Jy bestuur %1$s</string>
+    <string name="reminder_body_driver">%1$s om %2$s · %3$d passasier(s)</string>
+    <string name="reminder_title_service">Jou bespreking begin %1$s</string>
+    <string name="reminder_body_service">%1$s met %2$s om %3$s</string>
+    <string name="reminder_title_provider">\'n Bespreking begin %1$s</string>
+    <string name="reminder_body_provider">%1$s vir %2$s om %3$s</string>
+    <string name="settings_notify_requests">Besprekingsversoeke</string>
+    <string name="settings_notify_requests_hint">Wanneer iemand een van jou dienste of ritte bespreek</string>
+    <string name="settings_notify_updates">Aanvaar of afgekeur</string>
+    <string name="settings_notify_updates_hint">Wanneer \'n verskaffer of bestuurder jou bespreking beantwoord</string>
+    <string name="settings_notify_messages">Boodskappe</string>
+    <string name="settings_notify_messages_hint">Nuwe boodskappe, behalwe in die klets wat oop is</string>
+    <string name="settings_notify_reviews">Resensies</string>
+    <string name="settings_notify_reviews_hint">Wanneer iemand jou na \'n bespreking gradeer</string>
+    <string name="settings_reminders">Vertrekherinneringe</string>
+    <string name="settings_reminders_hint">Voor \'n aanvaarde rit of bespreekte tyd - dit kom selfs wanneer die toep toe is</string>
+    <string name="settings_reminders_off">Af</string>
+    <string name="settings_reminders_30">30 min</string>
+    <string name="settings_reminders_60">1 uur</string>
+    <string name="settings_reminders_120">2 uur</string>
+
+    <!-- Boodskappe -->
+    <string name="messages_filter_all">Alles</string>
+    <string name="messages_filter_unread">Ongelees</string>
+    <string name="messages_filter_unread_count">Ongelees (%1$d)</string>
+    <string name="messages_none_unread">Jy is op hoogte - geen ongeleesde kletse nie.</string>
+    <string name="messages_no_matches">Geen kletse pas by jou soektog nie.</string>
+    <string name="chat_today">Vandag</string>
+    <string name="chat_yesterday">Gister</string>
+
+    <!-- Ontwerpoudit: foute in die gebruiker se taal -->
+    <string name="error_not_signed_in">Jy is afgemeld. Meld weer aan om voort te gaan.</string>
+    <string name="error_price_negative">Die prys kan nie minder as R0 wees nie.</string>
+    <string name="error_wrong_password">Daardie wagwoord is nie reg nie.</string>
+    <string name="error_wrong_credentials">Verkeerde e-pos of wagwoord. Kontroleer dit, of tik Wagwoord vergeet.</string>
+    <string name="error_sign_in_failed">Kon jou nie aanmeld nie. Kontroleer jou verbinding en probeer weer.</string>
+    <string name="error_email_in_use">Daardie e-pos is reeds geregistreer - meld eerder aan.</string>
+    <string name="error_weak_password">Kies \'n sterker wagwoord.</string>
+    <string name="error_invalid_email">Voer \'n geldige e-posadres in.</string>
+    <string name="error_registration_failed">Kon nie jou rekening skep nie. Kontroleer jou besonderhede en probeer weer.</string>
+    <string name="error_service_title">Gee die diens \'n titel.</string>
+    <string name="error_delete_offline">Jy moet aanlyn wees om jou rekening uit te vee.</string>
+    <string name="error_report_self">Jy kan nie jouself rapporteer nie.</string>
+    <string name="error_rate_self">Jy kan nie jouself gradeer nie.</string>
+    <string name="error_message_self">Jy kan nie vir jouself \'n boodskap stuur nie.</string>
+    <string name="error_message_blocked">Jy kan nie vir hierdie persoon \'n boodskap stuur nie - een van julle het die ander geblokkeer.</string>
+    <string name="error_block_self">Jy kan nie jouself blokkeer nie.</string>
+    <string name="error_message_empty">Tik eers \'n boodskap.</string>
+    <string name="error_message_too_long">Daardie boodskap is te lank - verdeel dit in \'n paar korter boodskappe.</string>
+    <string name="error_review_too_long">Daardie resensie is te lank - hou dit onder 300 karakters.</string>
+    <string name="error_ride_full">Hierdie rit is vol.</string>
+    <string name="error_ride_full_accept">Hierdie rit is vol - keur die versoek af of maak \'n sitplek vry.</string>
+    <string name="error_no_email">Hierdie rekening het geen e-posadres nie.</string>
+    <string name="error_not_found">Dit is nie meer beskikbaar nie - dit is dalk uitgevee.</string>
+    <string name="error_not_allowed">Jy mag dit nie doen nie. As dit aanhou gebeur, meld af en weer aan.</string>
+    <string name="error_offline">Jy is vanlyn, en dit is nog nie op hierdie foon gestoor nie.</string>
+    <string name="error_time_passed">Kies \'n tyd wat nog nie verby is nie.</string>
+    <string name="error_not_provider">Slegs die verskaffer of bestuurder kan hierdie bespreking verander.</string>
+    <string name="error_seats">Bied ten minste een sitplek aan.</string>
+    <string name="error_rating_range">\'n Gradering moet tussen 1 en 5 sterre wees.</string>
+    <string name="error_wrong_account">Bevestig met dieselfde rekening waarmee jy aangemeld is.</string>
+    <string name="error_choose_reason">Kies \'n rede.</string>
+    <string name="error_delete_failed">Kon nie klaar jou rekening uitvee nie - probeer asseblief weer.</string>
+    <string name="error_password_check">Kon nie jou wagwoord kontroleer nie. Kontroleer jou verbinding en probeer weer.</string>
+    <string name="error_reset_email">Kon nie die herstel-e-pos stuur nie. Kontroleer die adres en probeer weer.</string>
+    <string name="error_booking_failed">Kon nie jou bespreking stuur nie. Kontroleer jou verbinding en probeer weer.</string>
+    <string name="error_booking_transition">Daardie bespreking kan nie na daardie status skuif nie.</string>
+    <string name="error_email_password">Voer jou e-pos en wagwoord in.</string>
+    <string name="error_enter_password">Voer jou wagwoord in.</string>
+    <string name="error_slot_clash">Jy het reeds \'n bespreking binne \'n uur van hierdie tyd aanvaar - keur dit af of verander eers die ander een.</string>
+    <string name="error_not_verified">Slegs geverifieerde bestuurders kan ritte aanbied. Word geverifieer in Instellings > Bestuurderverifikasie.</string>
+    <string name="error_fingerprint_reset">Vingerafdruk-aanmelding is teruggestel omdat hierdie foon se vingerafdrukke of gesig verander het. Meld aan met jou wagwoord en skakel dit dan weer aan in Instellings.</string>
+    <string name="error_password_changed">Jou wagwoord het verander. Meld aan met die nuwe een en skakel dan vingerafdruk-aanmelding weer aan in Instellings.</string>
+    <string name="error_phone_empty">Voer jou selfoonnommer in.</string>
+    <string name="error_phone_length">\'n Selfoonnommer het 10 syfers, bv. 082 123 4567.</string>
+    <string name="error_phone_not_sa">Voer \'n Suid-Afrikaanse nommer in (begin met 0 of +27).</string>
+    <string name="error_phone_prefix">Dit is nie \'n Vodacom-, MTN-, Cell C- of Telkom-selfoonnommer nie - kontroleer die eerste drie syfers (bv. 082, 073, 084, 081).</string>
+    <string name="error_phone_placeholder">Dit lyk nie soos \'n regte nommer nie.</string>
+    <string name="error_load_failed">Kon dit nie laai nie. Kontroleer jou verbinding en probeer weer.</string>
+    <string name="error_action_failed">Dit het nie gewerk nie. Kontroleer jou verbinding en probeer weer.</string>
+
+    <!-- Ontwerpoudit: leë skerms, beskikbaarheid, weekstrook vir TalkBack -->
+    <string name="services_empty_title">Nog geen dienste hier nie</string>
+    <string name="services_empty_body">Wees die eerste - bied iets aan waarmee jy goed is.</string>
+    <string name="services_empty_filtered_title">Geen dienste pas nie</string>
+    <string name="services_empty_filtered_body">Probeer \'n ander woord of kategorie - of bied hierdie diens self aan.</string>
+    <string name="transport_empty_title">Nog geen ritte nie</string>
+    <string name="transport_empty_body">Bied die eerste een aan - ander studente op jou roete sal dit sien.</string>
+    <string name="transport_empty_filtered_title">Geen ritte pas nie</string>
+    <string name="transport_empty_filtered_body">Probeer \'n wyer soekradius in Instellings, of bied hierdie rit self aan.</string>
+    <string name="messages_empty_title">Nog geen kletse nie</string>
+    <string name="service_available_when">Beskikbaar: %1$s</string>
+    <string name="home_day_nothing">%1$s %2$d, niks bespreek nie</string>
+    <plurals name="home_day_bookings">
+        <item quantity="one">%1$s %2$d, %3$d bespreking</item>
+        <item quantity="other">%1$s %2$d, %3$d besprekings</item>
+    </plurals>
+</resources>

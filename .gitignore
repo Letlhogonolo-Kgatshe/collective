@@ -1,0 +1,51 @@
+# ---- Root ----
+.DS_Store
+*.log
+.env
+.env.local
+
+# ---- Node / Backend ----
+backend/node_modules/
+backend/dist/
+backend/coverage/
+backend/.env
+backend/npm-debug.log*
+backend/*.tsbuildinfo
+
+# ---- Android ----
+android/*.iml
+android/.gradle/
+android/local.properties
+android/.idea/
+android/.idea/**/workspace.xml
+android/.idea/**/tasks.xml
+android/.idea/shelf/
+android/.DS_Store
+android/build/
+android/captures/
+android/.externalNativeBuild/
+android/.cxx/
+android/app/build/
+android/app/release/
+android/app/debug/
+
+# Android Studio AI-assistant scratch notes (not project source)
+android/.artifacts/
+
+# Firebase / secrets - never commit real credentials
+android/app/google-services.json
+backend/serviceAccountKey.json
+backend/firebase-adminsdk*.json
+
+# Keystores
+android/*.jks
+android/*.keystore
+android/app/*.jks
+android/app/*.keystore
+
+# Gradle
+android/.gradle/
+android/gradle-app.setting
+
+# OS
+Thumbs.db

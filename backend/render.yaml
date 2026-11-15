@@ -1,0 +1,34 @@
+# Render.com Blueprint - deploy this API with "New + Blueprint" pointed at
+# this repo (backend/render.yaml).
+#
+# The deployed API sends the app's push notifications (POST /api/notify).
+# The app then needs the service's URL in android/local.properties:
+#   COLLECTIVE_API_URL=https://<service>.onrender.com/
+#
+# The `sync: false` variables are secrets - Render asks for them when the
+# Blueprint is created, so they never live in this file.
+#   FIREBASE_PROJECT_ID            e.g. collective-a00d1
+#   FIREBASE_SERVICE_ACCOUNT_JSON  the full service account JSON, on one line
+services:
+  - type: web
+    name: collective-api
+    runtime: node
+    plan: free
+    rootDir: backend
+    # NODE_ENV=production would make npm skip devDependencies, which include tsc.
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+      - key: SEED_ON_STARTUP
+        value: "false"
+      - key: ENABLE_LEGACY_ROUTES
+        value: "false"
+      - key: FIREBASE_PROJECT_ID
+        sync: false
+      - key: FIREBASE_SERVICE_ACCOUNT_JSON
+        sync: false

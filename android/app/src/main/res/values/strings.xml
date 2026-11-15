@@ -1,0 +1,633 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Collective</string>
+    <string name="notification_channel_id">collective_default_channel</string>
+    <string name="notification_channel_name">Collective updates</string>
+
+    <!-- Google SSO: the web client ID from Firebase console > Project settings > General,
+         used by ui/auth/GoogleCredentialSignIn.kt. -->
+    <string name="default_web_client_id" translatable="false">89690904462-fr573q5c2a948gf3c592b6lo1nb560gu.apps.googleusercontent.com</string>
+
+    <!-- Common -->
+    <string name="action_continue">Continue</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_ok">OK</string>
+    <string name="action_save">Save</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_search">Search</string>
+    <string name="action_send">Send</string>
+    <string name="action_book_now">Book now</string>
+    <string name="action_message">Message</string>
+    <string name="action_logout">Sign out</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_offer_service">Offer service</string>
+    <string name="action_offer_ride">Offer ride</string>
+    <string name="action_join">Join</string>
+    <string name="action_book">Book</string>
+    <string name="loading">Loading…</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_network">No internet connection. Showing saved data.</string>
+    <string name="empty_state_generic">Nothing here yet.</string>
+
+    <!-- Auth: Login -->
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">The campus marketplace, made for students</string>
+    <string name="login_email_label">Student email / Username</string>
+    <string name="login_password_label">Password</string>
+    <string name="login_button">Sign in</string>
+    <string name="login_sso_google">Continue with Google (SSO)</string>
+    <string name="login_no_account">No account?</string>
+    <string name="login_register_link">Register here</string>
+    <string name="login_biometric_prompt_title">Unlock Collective</string>
+    <string name="login_biometric_prompt_subtitle">Use your fingerprint or face to sign in faster</string>
+    <string name="login_use_biometric">Sign in with biometrics</string>
+
+    <!-- Auth: Register -->
+    <string name="register_title">Create your account</string>
+    <string name="register_first_name">First name</string>
+    <string name="register_last_name">Last name</string>
+    <string name="register_university">University</string>
+    <string name="register_email">Student email</string>
+    <string name="register_phone">Phone number</string>
+    <string name="register_password">Password</string>
+    <string name="register_confirm_password">Confirm password</string>
+    <string name="register_password_hint">At least 8 characters, with upper case, lower case, a number and a symbol</string>
+    <string name="register_button">Create account</string>
+    <string name="register_have_account">Already have an account?</string>
+    <string name="register_login_link">Sign in</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Good day, %1$s</string>
+    <string name="home_search_placeholder">Search services or people</string>
+    <string name="home_nearby_services">Nearby services</string>
+    <string name="home_see_all">See all</string>
+    <string name="home_need_transport">Need transport?</string>
+    <string name="home_find_ride">Find a ride</string>
+    <string name="home_recommended">Recommended for you</string>
+    <string name="home_quick_actions">Quick actions</string>
+    <string name="home_action_offer_service">Offer service</string>
+    <string name="home_action_find_ride">Find ride</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_services">Services</string>
+    <string name="nav_transport">Transport</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Services -->
+    <string name="services_title">Services</string>
+    <string name="services_search_placeholder">Search services, students…</string>
+    <string name="services_category_all">All</string>
+    <string name="services_category_academic">Academic</string>
+    <string name="services_category_tech">Tech</string>
+    <string name="services_category_creative">Creative</string>
+    <string name="services_category_errands">Errands</string>
+    <string name="services_category_other">Other</string>
+    <string name="services_available">Available now</string>
+    <string name="services_busy">Busy</string>
+    <string name="services_create_title">Offer a new service</string>
+    <string name="services_field_title">Service title</string>
+    <string name="services_field_description">Description</string>
+    <string name="services_field_category">Category</string>
+    <string name="services_field_price">Price (R)</string>
+    <string name="services_field_availability">Availability</string>
+    <string name="services_detail_skills">Skills</string>
+    <string name="services_detail_reviews">Reviews</string>
+
+    <!-- Transport -->
+    <string name="transport_title">Transport</string>
+    <string name="transport_tab_route">Route</string>
+    <string name="transport_tab_carpool">Carpool</string>
+    <string name="transport_from">From</string>
+    <string name="transport_to">To</string>
+    <string name="transport_students_driving_today">%1$d students driving today</string>
+    <string name="transport_seats_left">%1$d seats left</string>
+    <string name="transport_offer_ride_title">Offer a ride</string>
+    <string name="transport_field_pickup">Pickup location</string>
+    <string name="transport_field_destination">Destination</string>
+    <string name="transport_field_date">Date</string>
+    <string name="transport_field_time">Time</string>
+    <string name="transport_field_seats">Available seats</string>
+    <string name="transport_field_price">Price per seat (R)</string>
+    <string name="transport_offline_banner">You\'re offline. Showing your last saved rides — they\'ll sync once you\'re back online.</string>
+    <string name="transport_booking_confirmed">Seat requested - waiting for the driver to accept</string>
+    <string name="transport_booking_failed">Could not book that ride: %1$s</string>
+    <string name="transport_delete_confirm_title">Delete this ride offer?</string>
+    <string name="transport_delete_confirm_message">This removes it for everyone, including anyone who\'s already booked a seat. This can\'t be undone.</string>
+
+    <!-- Messages -->
+    <string name="messages_title">Messages</string>
+    <string name="messages_search_placeholder">Search messages…</string>
+    <string name="messages_empty">No conversations yet. Book a service or ride to start chatting.</string>
+    <string name="messages_input_placeholder">Type a message</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_stat_services">Services</string>
+    <string name="profile_stat_rides">Rides</string>
+    <string name="profile_stat_reviews">Reviews</string>
+    <string name="profile_skills">Skills</string>
+    <string name="profile_transport_role">Transport role</string>
+    <string name="profile_role_driver">Driver</string>
+    <string name="profile_role_passenger">Passenger</string>
+    <string name="profile_role_both">Both</string>
+    <string name="profile_badges">Badges</string>
+    <string name="profile_points">%1$d points</string>
+    <string name="profile_notification_settings">Notification settings</string>
+    <string name="profile_edit_title">Edit profile</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_english">English</string>
+    <string name="settings_language_setswana">Setswana</string>
+    <string name="settings_language_afrikaans">Afrikaans</string>
+    <string name="settings_notifications">Push notifications</string>
+    <string name="settings_biometrics">Sign in with fingerprint or face</string>
+    <string name="settings_offline_mode">Offline mode</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_about">About Collective</string>
+
+    <!-- Gamification -->
+    <string name="badge_unlocked_title">Badge unlocked!</string>
+    <string name="badge_first_trade">First Trade</string>
+    <string name="badge_community_builder">Community Builder</string>
+    <string name="badge_road_warrior">Road Warrior</string>
+    <string name="badge_five_star">Five Star</string>
+
+    <!-- Record keeping -->
+    <string name="history_title">Transaction history</string>
+    <string name="history_total_saved">Total saved: R%1$.2f</string>
+    <string name="history_empty">No transactions yet.</string>
+    <string name="history_my_bookings">My bookings</string>
+    <string name="history_requests">Requests for me</string>
+    <string name="history_requests_empty">No one has booked your services or rides yet.</string>
+    <string name="booking_accept">Accept</string>
+    <string name="booking_decline">Decline</string>
+    <string name="booking_mark_completed">Mark completed</string>
+    <string name="booking_delete_confirm_title">Delete this booking?</string>
+    <string name="booking_delete_confirm_message">This removes it from both your and the other person\'s history. This can\'t be undone.</string>
+    <!-- Admin / user directory -->
+    <string name="admin_title">All users</string>
+    <string name="admin_summary">%1$d students · %2$d services · %3$d rides</string>
+    <string name="admin_search_placeholder">Search name, email or university…</string>
+    <string name="admin_field_user_id">User ID</string>
+    <string name="admin_field_points">Points</string>
+    <string name="admin_field_listings">Listings</string>
+    <string name="admin_field_devices">Registered devices</string>
+    <string name="error_fill_all_fields">Please fill in all fields</string>
+    <string name="error_enter_email_password">Enter your email and password</string>
+    <string name="services_rate_provider">Rate this provider</string>
+    <string name="profile_skills_placeholder">Python, Tutoring, Graphic Design</string>
+    <string name="offline_showing_saved">Can’t reach the server – showing saved data</string>
+    <string name="action_back">Back</string>
+    <string name="offline_global_banner">You’re offline – showing saved data. Changes upload when you reconnect.</string>
+    <string name="messages_sending">Sending…</string>
+    <string name="messages_start_conversation">No messages yet – say hello!</string>
+    <string name="transport_no_matches">No rides match those places.</string>
+    <string name="transport_your_ride">Your ride</string>
+    <string name="service_booking_confirmed">Booking requested – waiting for the provider to accept</string>
+    <string name="services_own_listing">This is your own service</string>
+    <string name="services_delete_confirm_title">Delete this service?</string>
+    <string name="services_delete_confirm_message">This removes the listing for everyone. This can\'t be undone.</string>
+    <string name="services_rate_hint">You can rate this provider once they\'ve completed your booking – from Profile → Transaction history.</string>
+
+    <!-- Sign-in: forgot password -->
+    <string name="login_forgot_password">Forgot password?</string>
+    <string name="login_or">or</string>
+    <string name="reset_title">Reset your password</string>
+    <string name="reset_message">Enter the email you signed up with and we\'ll send you a link to choose a new password.</string>
+    <string name="reset_send">Send link</string>
+    <string name="reset_sent">If an account exists for %1$s, a reset link is on its way. Check your inbox (and spam folder).</string>
+
+    <!-- Settings -->
+    <string name="settings_section_account">Account</string>
+    <string name="settings_edit_profile_hint">Name, university, phone and skills</string>
+    <string name="settings_reset_password">Change password</string>
+    <string name="settings_reset_sent">Password reset link sent to %1$s</string>
+    <string name="settings_blocked_users">Blocked people</string>
+    <string name="settings_blocked_users_hint">People who can\'t message you</string>
+    <string name="settings_sign_out_confirm">Sign out of Collective?</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_section_transport">Transport</string>
+    <string name="settings_ride_radius">Ride search radius</string>
+    <string name="settings_ride_radius_hint">How close a ride\'s pickup or drop-off must be to the place you pick</string>
+    <string name="settings_km">%1$d km</string>
+    <string name="settings_version">Version</string>
+    <string name="blocked_empty">You haven\'t blocked anyone.</string>
+
+    <!-- Chat: edit, delete, block, report -->
+    <string name="messages_edited">Edited</string>
+    <string name="messages_unknown_student">Collective student</string>
+    <string name="chat_more">More options</string>
+    <string name="chat_edit">Edit</string>
+    <string name="chat_editing">Editing message</string>
+    <string name="chat_delete_confirm_title">Delete this message?</string>
+    <string name="chat_delete_confirm_message">It will be removed for both of you.</string>
+    <string name="chat_deleted_notice">Message deleted</string>
+    <string name="chat_block">Block</string>
+    <string name="chat_unblock">Unblock</string>
+    <string name="chat_block_confirm_title">Block %1$s?</string>
+    <string name="chat_block_confirm_message">Neither of you will be able to message the other. You can unblock them any time in Settings → Blocked people.</string>
+    <string name="chat_blocked_banner">You\'ve blocked this person.</string>
+    <string name="chat_blocked_notice">Blocked. You won\'t get messages from them.</string>
+    <string name="chat_unblocked_notice">Unblocked</string>
+    <string name="chat_report_user">Report user</string>
+    <string name="chat_report_message">Report message</string>
+    <string name="report_title">Report to Collective</string>
+    <string name="report_details_hint">Anything else we should know? (optional)</string>
+    <string name="report_send">Send report</string>
+    <string name="report_sent">Report sent. Thanks for keeping Collective safe.</string>
+    <string name="report_reason_spam">Spam</string>
+    <string name="report_reason_harassment">Harassment or bullying</string>
+    <string name="report_reason_scam">Scam or fraud</string>
+    <string name="report_reason_inappropriate">Inappropriate content</string>
+    <string name="report_reason_other">Something else</string>
+
+    <!-- Rides, bookings, ratings, points -->
+    <string name="transport_full">Full</string>
+    <string name="booking_status_pending">Pending</string>
+    <string name="booking_status_accepted">Accepted</string>
+    <string name="booking_status_declined">Declined</string>
+    <string name="booking_status_completed">Completed</string>
+    <string name="history_points_earned">+%1$d points for completed bookings</string>
+    <string name="history_you_rated">You rated %1$d★</string>
+    <string name="history_waiting_for_provider">Waiting for the provider to respond</string>
+    <string name="history_rate_stars">Rate %1$d stars</string>
+    <string name="profile_level">Level %1$d</string>
+
+    <!-- Phone numbers -->
+    <string name="phone_hint">South African cellphone, e.g. 082 123 4567</string>
+    <string name="phone_network_detected">%1$s · %2$s number</string>
+
+    <!-- Chat: delete options -->
+    <string name="chat_delete_choice_message">Delete it for everyone in this chat, or only from your own view?</string>
+    <string name="chat_delete_for_me_message">It will be removed from your view only. The other person still sees it.</string>
+    <string name="chat_delete_for_everyone">Delete for everyone</string>
+    <string name="chat_delete_for_me">Delete for me</string>
+
+    <!-- Transport: trips vs carpools, map search -->
+    <string name="transport_type_trip">One-off trip</string>
+    <string name="transport_type_carpool">Regular carpool</string>
+    <string name="transport_route_hint">One-off trips on a set date – book a seat for that journey.</string>
+    <string name="transport_carpool_hint">Regular shared commutes on set days – join to ride along every time.</string>
+    <string name="transport_days">Runs on</string>
+    <string name="transport_pick_days_error">Pick at least one day the carpool runs</string>
+    <string name="transport_every_weekday">Every weekday</string>
+    <string name="transport_every_day">Every day</string>
+    <string name="transport_every">Every %1$s</string>
+    <string name="transport_departed">Departed</string>
+    <string name="transport_my_location">My location</string>
+    <string name="transport_trip_count">%1$d trips</string>
+    <string name="transport_carpool_count">%1$d carpools</string>
+    <string name="transport_within_km">within %1$d km</string>
+    <string name="day_mon">Mon</string>
+    <string name="day_tue">Tue</string>
+    <string name="day_wed">Wed</string>
+    <string name="day_thu">Thu</string>
+    <string name="day_fri">Fri</string>
+    <string name="day_sat">Sat</string>
+    <string name="day_sun">Sun</string>
+
+    <!-- Notifications -->
+    <string name="settings_section_notifications">Notifications</string>
+    <string name="settings_ride_full_alerts">Ride full alerts</string>
+    <string name="settings_ride_full_alerts_hint">Tell me when every seat on a ride I offer is taken</string>
+    <string name="notif_ride_full_title">Your ride is full</string>
+    <string name="notif_ride_full_body">Every seat on %1$s has been taken.</string>
+
+    <!-- History: filters and sorting -->
+    <string name="history_none_with_status">No bookings with this status.</string>
+    <string name="history_sort_newest">Newest</string>
+    <string name="history_sort_oldest">Oldest</string>
+    <string name="history_booked_on">Booked %1$s</string>
+
+    <!-- Chat receipts -->
+    <string name="messages_sent">Sent</string>
+    <string name="messages_read">Read</string>
+
+    <!-- Trip safety -->
+    <string name="trip_share">Share trip</string>
+    <string name="trip_no_phone">no number shared</string>
+    <string name="trip_share_passenger">I\'m getting a lift with %1$s on Collective: %2$s, %3$s. Driver\'s number: %4$s.</string>
+    <string name="trip_share_driver">I\'m giving %1$s a lift on Collective: %2$s, %3$s. Passenger\'s number: %4$s.</string>
+    <string name="trip_share_location">My location: %1$s</string>
+    <string name="sos_button">SOS</string>
+    <string name="sos_title">Emergency help</string>
+    <string name="sos_subtitle">Nothing is called or sent until you confirm it in the next app.</string>
+    <string name="sos_call_112">Call 112</string>
+    <string name="sos_call_112_hint">Emergency number - works on any network, even without airtime</string>
+    <string name="sos_call_saps">Call 10111</string>
+    <string name="sos_call_saps_hint">SAPS police emergency line</string>
+    <string name="sos_text_contact">Text %1$s</string>
+    <string name="sos_text_contact_hint">Sends your emergency contact the trip details and your location</string>
+    <string name="sos_no_contact">Add an emergency contact in Settings → Safety to text them from here</string>
+    <string name="sos_sms_body">SOS - I need help. I\'m on a Collective lift: %1$s, %2$s, with %3$s (%4$s).</string>
+    <string name="settings_section_safety">Safety</string>
+    <string name="settings_emergency_contact">Emergency contact</string>
+    <string name="settings_emergency_contact_hint">Who the SOS button texts during a ride</string>
+    <string name="settings_emergency_contact_explain">Saved on this phone only - never uploaded. The SOS button can text this person your trip details and location.</string>
+    <string name="settings_emergency_contact_name">Name</string>
+
+    <!-- Biometric lock -->
+    <string name="lock_title">Collective is locked</string>
+    <string name="lock_message">Use your fingerprint or face to continue.</string>
+    <string name="lock_unlock">Unlock</string>
+    <string name="lock_use_password">Use password instead</string>
+    <string name="settings_biometrics_hint">Adds a fingerprint option to the sign-in screen</string>
+    <string name="settings_biometrics_unavailable">Needs a fingerprint (or secure face unlock) set up in your phone\'s settings</string>
+    <string name="settings_biometrics_confirm">Confirm it\'s you to turn on fingerprint sign-in</string>
+    <string name="settings_biometrics_password_explain">Enter your password once. It\'s saved on this phone, encrypted with a key only your fingerprint can unlock.</string>
+    <string name="settings_reopen_lock">Also lock when the app reopens</string>
+    <string name="settings_reopen_lock_hint">Ask for your fingerprint when you come back after a minute away</string>
+    <string name="login_fingerprint">Sign in with fingerprint</string>
+    <string name="login_fingerprint_as">as %1$s</string>
+
+    <!-- Delete account -->
+    <string name="settings_delete_account">Delete account</string>
+    <string name="settings_delete_account_hint">Permanently remove your account and data</string>
+    <string name="delete_account_title">This can\'t be undone</string>
+    <string name="delete_account_what_goes">Deleting your account removes: your sign-in, your name, email, phone number, university and skills, every service and ride you offered, every booking you\'re part of (accepted seats are given back), the messages you sent, and your blocked list.</string>
+    <string name="delete_account_what_stays">An anonymous record of your points and ratings is kept so they can\'t be reset by signing up again. Messages others sent you stay in their chats without your name. Reports you made stay with the admin.</string>
+    <string name="delete_account_confirm_word" translatable="false">DELETE</string>
+    <string name="delete_account_type_to_confirm">Type %1$s to confirm</string>
+    <string name="delete_account_button">Delete my account</string>
+    <string name="delete_account_button_google">Confirm with Google and delete</string>
+
+    <!-- Onboarding -->
+    <string name="intro_services_title">Find student services</string>
+    <string name="intro_services_body">Tutoring, tech help, design and errands from students on your campus - or offer your own skills.</string>
+    <string name="intro_rides_title">Share lifts safely</string>
+    <string name="intro_rides_body">One-off trips and regular carpools around Cape Town, with Share trip and an SOS button on every accepted ride.</string>
+    <string name="intro_points_title">Earn points and badges</string>
+    <string name="intro_points_body">Every completed booking, service and ride earns points. Rate the people you deal with to keep the community honest.</string>
+    <string name="intro_skip">Skip</string>
+    <string name="intro_next">Next</string>
+    <string name="intro_get_started">Get started</string>
+    <string name="settings_show_intro">Show the introduction again</string>
+
+    <!-- Written reviews -->
+    <string name="reviews_title">Reviews · %1$s</string>
+    <string name="reviews_none_yet">No reviews yet.</string>
+    <string name="reviews_count">%1$d reviews</string>
+    <string name="review_comment_hint">Say how it went (optional)</string>
+    <string name="review_submit">Submit rating</string>
+    <string name="profile_my_reviews">My reviews</string>
+
+    <!-- Service time slots -->
+    <string name="booking_slot_title">Book %1$s</string>
+    <string name="booking_slot_availability">Usually available: %1$s</string>
+    <string name="booking_slot_note">Note to the provider (optional)</string>
+    <string name="booking_slot_past">That time has already passed.</string>
+    <string name="booking_slot_request">Request booking</string>
+    <string name="history_slot">For %1$s</string>
+
+    <!-- Verified drivers -->
+    <string name="driver_verified_badge">Verified driver</string>
+    <string name="driver_title">Verified driver</string>
+    <string name="driver_settings_hint">Get a verified badge on the rides you offer</string>
+    <string name="driver_submit">Send for verification</string>
+    <string name="driver_update">Update details</string>
+    <string name="driver_car_heading">Your car</string>
+    <string name="driver_make">Make (e.g. Volkswagen)</string>
+    <string name="driver_model">Model (e.g. Polo)</string>
+    <string name="driver_colour">Colour</string>
+    <string name="driver_plate">Registration plate</string>
+    <string name="driver_licence_expiry">Driver\'s licence expiry date</string>
+    <string name="driver_privacy_note">Nothing is uploaded. Your documents are only looked at in person, and passengers see just your car and the badge.</string>
+    <string name="driver_status_none">Not verified</string>
+    <string name="driver_status_none_body">Add your car below and send it for verification to get a verified badge on your rides.</string>
+    <string name="driver_status_pending">Waiting for your in-person check</string>
+    <string name="driver_status_pending_body">Bring your driver\'s licence and your car\'s licence disc (or registration papers) to the campus admin office. Once they\'ve checked them, you\'ll get the badge.</string>
+    <string name="driver_status_verified">You\'re a verified driver</string>
+    <string name="driver_status_verified_body">Passengers see the badge and your car on every ride you offer. Changing your car details sends you back for a new check.</string>
+    <string name="driver_status_expired">Your licence date has passed</string>
+    <string name="driver_status_expired_body">Update the expiry date from your new licence and bring it in to be checked again.</string>
+    <string name="driver_status_rejected">Not approved</string>
+    <string name="driver_status_rejected_body">Fix the details below and send them again, then bring your documents in.</string>
+    <string name="driver_reject_reason">Reason: %1$s</string>
+    <string name="driver_withdraw">Stop being a verified driver</string>
+    <string name="trip_share_vehicle">Car: %1$s</string>
+    <string name="admin_tab_drivers">Drivers (%1$d)</string>
+    <string name="admin_drivers_empty">No drivers waiting to be checked.</string>
+    <string name="admin_driver_car">Car</string>
+    <string name="admin_driver_check">Check the driver\'s licence (name, photo, expiry) and the car\'s licence disc against these details before approving.</string>
+    <string name="admin_driver_approve">Approve</string>
+    <string name="admin_driver_reject_title">Don\'t approve %1$s?</string>
+    <string name="admin_driver_reject_reason">Reason (shown to the driver)</string>
+
+    <!-- Admin: reports -->
+    <string name="admin_tab_users">Users</string>
+    <string name="admin_tab_reports">Reports (%1$d)</string>
+    <string name="admin_reports_empty">No open reports.</string>
+    <string name="admin_report_by">Reported by</string>
+    <string name="admin_report_when">When</string>
+    <string name="admin_report_details">Details</string>
+    <string name="admin_report_message">Message</string>
+    <string name="admin_report_dismiss">Dismiss</string>
+
+    <!-- Group 4 + redesign: sign-in options -->
+    <string name="login_option_google">Google</string>
+    <string name="login_option_fingerprint">Fingerprint</string>
+
+    <!-- Home (bento) -->
+    <string name="home_today">Today, %1$s</string>
+    <string name="home_signed_up">Signed up</string>
+    <string name="home_nothing_booked">Nothing booked yet</string>
+    <string name="home_find_something">Find a service or a ride to get started</string>
+    <string name="home_your_plan">Your plan</string>
+    <string name="home_nothing_on">Nothing booked for %1$s</string>
+    <string name="home_block_bookings">Bookings</string>
+    <string name="home_requests_waiting">requests waiting for you</string>
+    <string name="home_my_pending">%1$d of yours still pending</string>
+    <string name="home_block_transport">Transport</string>
+    <string name="home_rides_available">%1$d rides on offer</string>
+
+    <!-- Transaction history tabs -->
+    <string name="history_tab_active">Active (%1$d)</string>
+    <string name="history_tab_past">Past (%1$d)</string>
+    <string name="history_past_rides">Past rides</string>
+    <string name="history_past_rides_empty">No finished rides yet.</string>
+    <string name="history_past_services">Past services</string>
+    <string name="history_past_services_empty">No finished service bookings yet.</string>
+    <string name="history_with">with %1$s</string>
+    <string name="history_from">from %1$s</string>
+    <string name="history_just_now">Just now</string>
+
+    <!-- Service booking flow -->
+    <string name="service_detail_title">Service</string>
+    <string name="service_view">View service</string>
+    <string name="service_stat_rating">Rating</string>
+    <string name="service_stat_reviews">Reviews</string>
+    <string name="service_stat_availability">Available</string>
+    <string name="service_about">About</string>
+    <string name="service_select_date">Select date</string>
+    <string name="service_select_time">Select time</string>
+    <string name="service_fee">Price</string>
+    <string name="service_pick_time">Pick a time</string>
+    <string name="service_book">Book</string>
+    <string name="service_review_title">Review booking</string>
+    <string name="service_review_subtitle">Check the details before you send the request.</string>
+    <string name="service_review_provider">Provider</string>
+    <string name="service_review_details">Booking details</string>
+    <string name="service_review_payment">Payment summary</string>
+    <string name="service_change">Change</string>
+    <string name="service_booking_fee">Booking fee</string>
+    <string name="service_total">Total</string>
+    <string name="service_pay_in_person">You pay the provider directly when you meet. Collective never asks for card details.</string>
+    <string name="service_confirm_booking">Confirm booking</string>
+    <string name="service_done_title">Booking requested!</string>
+    <string name="service_done_body">Your request is with %1$s. You\'ll get a notification when they accept it.</string>
+    <string name="service_booking_ref">Booking #%1$s</string>
+    <string name="service_view_bookings">View my bookings</string>
+    <string name="service_go_home">Go to Home</string>
+    <string name="services_edit_title">Edit service</string>
+
+    <!-- Delete account -->
+    <string name="delete_account_heading">Delete your account</string>
+    <string name="delete_account_intro">Deleting your account is permanent - you won\'t be able to get your data back.</string>
+    <string name="delete_account_you_have">You have %1$d points, %2$d badges and %3$d reviews. If you delete your account, they\'re gone for good. Are you sure?</string>
+    <string name="delete_account_go_back">No, go back</string>
+    <string name="delete_account_continue">Yes, continue</string>
+
+    <!-- Driver verification: revoke -->
+    <string name="driver_status_revoked">Verification revoked</string>
+    <string name="driver_status_revoked_body">The admin has taken your verified badge away, so you can\'t offer rides for now. Check your details below and send them again to be checked.</string>
+    <string name="admin_driver_revoke">Revoke</string>
+    <string name="admin_driver_revoke_title">Revoke %1$s\'s verification?</string>
+    <string name="admin_drivers_waiting">Waiting for their check</string>
+    <string name="admin_drivers_verified">Verified drivers (%1$d)</string>
+    <string name="admin_drivers_verified_empty">No verified drivers yet.</string>
+    <string name="offer_ride_not_verified_title">Verified drivers only</string>
+    <string name="offer_ride_not_verified_body">To keep passengers safe, only drivers whose licence and car were checked by the admin can offer rides.</string>
+    <string name="offer_ride_get_verified">Get verified</string>
+
+    <!-- Transport route -->
+    <string name="transport_route_estimate">(estimate)</string>
+
+    <!-- Notifications -->
+    <string name="channel_bookings">Booking requests and answers</string>
+    <string name="channel_messages">Messages</string>
+    <string name="channel_reviews">Reviews</string>
+    <string name="channel_reminders">Departure reminders</string>
+    <string name="notif_request_title">New booking request</string>
+    <string name="notif_request_body">%1$s wants to book %2$s</string>
+    <string name="notif_request_body_slot">%1$s wants to book %2$s on %3$s</string>
+    <string name="notif_accepted_title">Booking accepted</string>
+    <string name="notif_accepted_body">%1$s accepted your booking: %2$s</string>
+    <string name="notif_declined_title">Booking declined</string>
+    <string name="notif_declined_body">%1$s declined your booking: %2$s</string>
+    <string name="notif_messages_title">%1$s (%2$d new messages)</string>
+    <string name="notif_review_title">New review</string>
+    <string name="notif_review_body">You got %1$d★ - \"%2$s\"</string>
+    <string name="notif_review_body_stars">You got %1$d★ for a completed booking</string>
+    <string name="notif_a_service">a service</string>
+    <string name="notif_a_ride">a ride</string>
+    <string name="reminder_lead_30">in 30 minutes</string>
+    <string name="reminder_lead_60">in 1 hour</string>
+    <string name="reminder_lead_120">in 2 hours</string>
+    <string name="reminder_title_passenger">Your lift leaves %1$s</string>
+    <string name="reminder_body_passenger">%1$s at %2$s · %3$s</string>
+    <string name="reminder_title_driver">You\'re driving %1$s</string>
+    <string name="reminder_body_driver">%1$s at %2$s · %3$d passenger(s)</string>
+    <string name="reminder_title_service">Your booking starts %1$s</string>
+    <string name="reminder_body_service">%1$s with %2$s at %3$s</string>
+    <string name="reminder_title_provider">A booking starts %1$s</string>
+    <string name="reminder_body_provider">%1$s for %2$s at %3$s</string>
+    <string name="settings_notify_requests">Booking requests</string>
+    <string name="settings_notify_requests_hint">When someone books one of your services or rides</string>
+    <string name="settings_notify_updates">Accepted or declined</string>
+    <string name="settings_notify_updates_hint">When a provider or driver answers your booking</string>
+    <string name="settings_notify_messages">Messages</string>
+    <string name="settings_notify_messages_hint">New messages, except in the chat you have open</string>
+    <string name="settings_notify_reviews">Reviews</string>
+    <string name="settings_notify_reviews_hint">When someone rates you after a booking</string>
+    <string name="settings_reminders">Departure reminders</string>
+    <string name="settings_reminders_hint">Before an accepted ride or booked slot - these arrive even when the app is closed</string>
+    <string name="settings_reminders_off">Off</string>
+    <string name="settings_reminders_30">30 min</string>
+    <string name="settings_reminders_60">1 hour</string>
+    <string name="settings_reminders_120">2 hours</string>
+
+    <!-- Messages (WhatsApp-style list and chat) -->
+    <string name="messages_filter_all">All</string>
+    <string name="messages_filter_unread">Unread</string>
+    <string name="messages_filter_unread_count">Unread (%1$d)</string>
+    <string name="messages_none_unread">You\'re all caught up - no unread chats.</string>
+    <string name="messages_no_matches">No chats match your search.</string>
+    <string name="chat_today">Today</string>
+    <string name="chat_yesterday">Yesterday</string>
+
+    <!-- Design audit: errors in the user's language (ui/components/ErrorText.kt) -->
+    <string name="error_not_signed_in">You\'re signed out. Sign in again to carry on.</string>
+    <string name="error_price_negative">The price can\'t be less than R0.</string>
+    <string name="error_wrong_password">That password isn\'t right.</string>
+    <string name="error_wrong_credentials">Wrong email or password. Check them, or tap Forgot password.</string>
+    <string name="error_sign_in_failed">Couldn\'t sign you in. Check your connection and try again.</string>
+    <string name="error_email_in_use">That email is already registered - sign in instead.</string>
+    <string name="error_weak_password">Choose a stronger password.</string>
+    <string name="error_invalid_email">Enter a valid email address.</string>
+    <string name="error_registration_failed">Couldn\'t create your account. Check your details and try again.</string>
+    <string name="error_service_title">Give the service a title.</string>
+    <string name="error_delete_offline">You need to be online to delete your account.</string>
+    <string name="error_report_self">You can\'t report yourself.</string>
+    <string name="error_rate_self">You can\'t rate yourself.</string>
+    <string name="error_message_self">You can\'t message yourself.</string>
+    <string name="error_message_blocked">You can\'t message this person - one of you has blocked the other.</string>
+    <string name="error_block_self">You can\'t block yourself.</string>
+    <string name="error_message_empty">Type a message first.</string>
+    <string name="error_message_too_long">That message is too long - split it into a few shorter ones.</string>
+    <string name="error_review_too_long">That review is too long - keep it under 300 characters.</string>
+    <string name="error_ride_full">This ride is full.</string>
+    <string name="error_ride_full_accept">This ride is full - decline the request or free up a seat.</string>
+    <string name="error_no_email">This account has no email address.</string>
+    <string name="error_not_found">That\'s no longer available - it may have been deleted.</string>
+    <string name="error_not_allowed">You\'re not allowed to do that. If this keeps happening, sign out and sign in again.</string>
+    <string name="error_offline">You\'re offline, and this hasn\'t been saved on this phone yet.</string>
+    <string name="error_time_passed">Pick a time that hasn\'t passed yet.</string>
+    <string name="error_not_provider">Only the provider or driver can change this booking.</string>
+    <string name="error_seats">Offer at least one seat.</string>
+    <string name="error_rating_range">A rating must be between 1 and 5 stars.</string>
+    <string name="error_wrong_account">Confirm with the same account you\'re signed in with.</string>
+    <string name="error_choose_reason">Choose a reason.</string>
+    <string name="error_delete_failed">Couldn\'t finish deleting your account - please try again.</string>
+    <string name="error_password_check">Couldn\'t check your password. Check your connection and try again.</string>
+    <string name="error_reset_email">Couldn\'t send the reset email. Check the address and try again.</string>
+    <string name="error_booking_failed">Couldn\'t send your booking. Check your connection and try again.</string>
+    <string name="error_booking_transition">That booking can\'t move to that status.</string>
+    <string name="error_email_password">Enter your email and password.</string>
+    <string name="error_enter_password">Enter your password.</string>
+    <string name="error_slot_clash">You already accepted a booking within an hour of this time - decline it or change the other one first.</string>
+    <string name="error_not_verified">Only verified drivers can offer rides. Get verified in Settings > Driver verification.</string>
+    <string name="error_fingerprint_reset">Fingerprint sign-in was reset because this phone\'s fingerprints or face changed. Sign in with your password, then turn it on again in Settings.</string>
+    <string name="error_password_changed">Your password has changed. Sign in with the new one, then turn fingerprint sign-in on again in Settings.</string>
+    <string name="error_phone_empty">Enter your cellphone number.</string>
+    <string name="error_phone_length">A cellphone number has 10 digits, e.g. 082 123 4567.</string>
+    <string name="error_phone_not_sa">Enter a South African number (starting with 0 or +27).</string>
+    <string name="error_phone_prefix">That isn\'t a Vodacom, MTN, Cell C or Telkom cellphone number - check the first three digits (e.g. 082, 073, 084, 081).</string>
+    <string name="error_phone_placeholder">That doesn\'t look like a real number.</string>
+    <string name="error_load_failed">Couldn\'t load this. Check your connection and try again.</string>
+    <string name="error_action_failed">That didn\'t work. Check your connection and try again.</string>
+
+    <!-- Design audit: empty states, availability, week strip for TalkBack -->
+    <string name="services_empty_title">No services here yet</string>
+    <string name="services_empty_body">Be the first - offer something you\'re good at.</string>
+    <string name="services_empty_filtered_title">No services match</string>
+    <string name="services_empty_filtered_body">Try another word or category - or offer this service yourself.</string>
+    <string name="transport_empty_title">No rides yet</string>
+    <string name="transport_empty_body">Offer the first one - other students on your route will see it.</string>
+    <string name="transport_empty_filtered_title">No rides match</string>
+    <string name="transport_empty_filtered_body">Try a wider search radius in Settings, or offer this ride yourself.</string>
+    <string name="messages_empty_title">No chats yet</string>
+    <string name="service_available_when">Available: %1$s</string>
+    <string name="home_day_nothing">%1$s %2$d, nothing booked</string>
+    <plurals name="home_day_bookings">
+        <item quantity="one">%1$s %2$d, %3$d booking</item>
+        <item quantity="other">%1$s %2$d, %3$d bookings</item>
+    </plurals>
+</resources>

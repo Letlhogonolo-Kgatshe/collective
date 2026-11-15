@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette matching the dark, purple-accented mockups in the Part 1
+         Planning & Design document. Also referenced from ui/theme/Color.kt
+         for use inside Compose. -->
+    <color name="collective_background">#FF0F0B1E</color>
+    <color name="collective_surface">#FF1B1530</color>
+    <color name="collective_surface_variant">#FF241C3D</color>
+    <color name="collective_primary">#FF7C4DFF</color>
+    <color name="collective_primary_variant">#FF5E35D6</color>
+    <color name="collective_secondary">#FFFFC107</color>
+    <color name="collective_on_primary">#FFFFFFFF</color>
+    <color name="collective_on_background">#FFF5F3FA</color>
+    <color name="collective_on_surface_muted">#FFB3ABC9</color>
+    <color name="collective_success">#FF4CAF50</color>
+    <color name="collective_error">#FFEF5350</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

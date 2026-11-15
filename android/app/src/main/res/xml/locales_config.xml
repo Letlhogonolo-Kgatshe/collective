@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The languages this app ships strings for (values/, values-af/, values-tn/).
+  Declaring them lets Android 13+ offer Collective in the system's per-app
+  language settings, and backs AppCompatDelegate.setApplicationLocales()
+  from Settings -> Language.
+-->
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="en" />
+    <locale android:name="af" />
+    <locale android:name="tn" />
+</locale-config>

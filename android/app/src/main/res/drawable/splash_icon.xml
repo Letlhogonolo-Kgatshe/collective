@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The hands logo for the system launch splash. The splash shows the icon
+     inside a 160dp circle of a 240dp square, so the artwork is inset to sit
+     inside that circle. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/collective_logo"
+    android:inset="26%" />

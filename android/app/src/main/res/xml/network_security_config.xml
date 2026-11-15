@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  HTTPS everywhere (POE non-functional requirement). The app only talks to
+  Firebase and Google services, all of which are HTTPS, so no cleartext
+  exceptions are needed.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>
